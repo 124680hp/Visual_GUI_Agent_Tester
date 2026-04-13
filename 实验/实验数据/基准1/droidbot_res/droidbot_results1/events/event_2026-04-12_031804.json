@@ -1,0 +1,57 @@
+{
+  "tag": "2026-04-12_031804",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "330px-Hurricane_Ismael_14_sept_1995_2016Z_big",
+      "children": [
+        30
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          58,
+          232
+        ],
+        [
+          283,
+          447
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 28,
+      "temp_id": 29,
+      "size": "225*215",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "af3809c3c5a7b929bdc5dee844140e96",
+      "content_free_signature": "[class]android.view.View[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "2",
+      "desc": "<button text='330px-Hurricane_Ismael_14_sept_1995_2016Z_big' bound_box=58,232,283,447></button>"
+    }
+  },
+  "start_state": "acb7f0919da078d4bfd597b064243193",
+  "stop_state": "acb7f0919da078d4bfd597b064243193",
+  "event_str": "TouchEvent(state=acb7f0919da078d4bfd597b064243193, view=af3809c3c5a7b929bdc5dee844140e96(PageActivity/View-))"
+}

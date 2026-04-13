@@ -1,0 +1,4114 @@
+{
+  "tag": "2026-04-12_131954",
+  "state_str": "1535d47b5201c35ae7f8d880de0dc571",
+  "state_str_content_free": "5d9b20b0a030a6cda21dba4b9a6923a9",
+  "foreground_activity": "app.lawnchair/.LawnchairLauncher",
+  "activity_stack": [
+    "app.lawnchair/.LawnchairLauncher"
+  ],
+  "background_services": [
+    "com.nemu.nlp/.LocationService",
+    "com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl",
+    "android.ext.services/.notification.Assistant",
+    "com.android.webview/org.chromium.android_webview.services.MetricsBridgeService",
+    "com.android.systemui/.keyguard.KeyguardService",
+    "com.android.systemui/.ImageWallpaper",
+    "com.android.phone/com.android.internal.telephony.CellularNetworkService",
+    "io.github.ylimit.droidbotapp/.DroidBotIME",
+    "com.mumu.store/org.chromium.content.app.SandboxedProcessService0",
+    "com.android.networkstack/com.android.server.NetworkStackService",
+    "com.netease.nemu_vapi_android.nemu/com.netease.nemu_vapi_android.service.AppService",
+    "io.github.ylimit.droidbotapp/io.github.privacystreams.accessibility.PSAccessibilityService",
+    "com.android.systemui/.SystemUIService",
+    "com.netease.nemu_vapi_android.nemu/com.netease.nemu_vapi_android.service.ApiService",
+    "com.android.systemui/.dump.SystemUIAuxiliaryDumpService",
+    "com.android.networkstack.tethering/.TetheringService",
+    "com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService",
+    "com.mumu.acc/.AccService",
+    "com.android.location.fused/.FusedLocationService",
+    "app.lawnchair/com.android.quickstep.TouchInteractionService",
+    "android.ext.services/.autofill.InlineSuggestionRenderServiceImpl"
+  ],
+  "width": 720,
+  "height": 1280,
+  "views": [
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        1
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": -1,
+      "temp_id": 0,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "d11ab4d85f2485ccd6798719631382bd",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        2
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 1,
+      "size": "1280*720",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "c86a7f37aac8a8f9a28a7ad2fbb66cec",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        3
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "android:id/content",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 1,
+      "temp_id": 2,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]android:id/content[text]None[enabled,,]",
+      "view_str": "cb9f7c6cc2ef49680a69f42c17ee18f3",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]android:id/content"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        4,
+        97
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/launcher",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 2,
+      "temp_id": 3,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]app.lawnchair:id/launcher[text]None[enabled,,]",
+      "view_str": "70a9116e64b87dfb5b34310953388898",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]app.lawnchair:id/launcher"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 6,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        5,
+        6,
+        67,
+        68,
+        88,
+        89
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/drag_layer",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 3,
+      "temp_id": 4,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]app.lawnchair:id/drag_layer[text]None[enabled,,]",
+      "view_str": "4dac5e6aed5726313b2a8f73370eba3c",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]app.lawnchair:id/drag_layer"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/scrim_view",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 5,
+      "size": "1280*720",
+      "signature": "[class]android.view.View[resource_id]app.lawnchair:id/scrim_view[text]None[enabled,,]",
+      "view_str": "c0d362778779d7dfa9834db79efeb846",
+      "content_free_signature": "[class]android.view.View[resource_id]app.lawnchair:id/scrim_view"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        7
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/workspace",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ScrollView",
+      "scrollable": true,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 6,
+      "size": "1280*720",
+      "signature": "[class]android.widget.ScrollView[resource_id]app.lawnchair:id/workspace[text]None[enabled,,]",
+      "view_str": "444a368fbe5f00a700cebdf51d01227c",
+      "content_free_signature": "[class]android.widget.ScrollView[resource_id]app.lawnchair:id/workspace",
+      "allowed_actions": [
+        "scroll up",
+        "scroll down"
+      ],
+      "special_attrs": [],
+      "local_id": "0",
+      "desc": "<scrollbar bound_box=0,0,1280,720></scrollbar>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        8
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          10,
+          102
+        ],
+        [
+          1270,
+          562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 7,
+      "size": "1260*460",
+      "signature": "[class]android.view.ViewGroup[resource_id]None[text]None[enabled,,]",
+      "view_str": "db0d378f00aeb3aa84129dbaa6d105d3",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 22,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        9,
+        18,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          73,
+          102
+        ],
+        [
+          1207,
+          555
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 7,
+      "temp_id": 8,
+      "size": "1134*453",
+      "signature": "[class]android.view.ViewGroup[resource_id]None[text]None[enabled,,]",
+      "view_str": "c89b870f98b3c4ef2285c5c12c41460b",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u5e7f\u544a\u8f6e\u64ad",
+      "children": [
+        10
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          73,
+          102
+        ],
+        [
+          397,
+          328
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "app.lawnchair.o",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 8,
+      "temp_id": 9,
+      "size": "324*226",
+      "signature": "[class]app.lawnchair.o[resource_id]None[text]None[enabled,,]",
+      "view_str": "43da0cce3d0498ad68e2ca73cfd5e7fa",
+      "content_free_signature": "[class]app.lawnchair.o[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "1",
+      "desc": "<p text='\u5e7f\u544a\u8f6e\u64ad' bound_box=73,102,397,328></p>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        11
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          95,
+          121
+        ],
+        [
+          374,
+          309
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdvertiseBannerLayout",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 9,
+      "temp_id": 10,
+      "size": "279*188",
+      "signature": "[class]android.widget.FrameLayout[resource_id]com.mumu.store:id/widgetAdvertiseBannerLayout[text]None[enabled,,]",
+      "view_str": "6ac02e1fb43cdfeacdc804c38dd317cd",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]com.mumu.store:id/widgetAdvertiseBannerLayout"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        12
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          96,
+          122
+        ],
+        [
+          373,
+          308
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipper",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ViewFlipper",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 10,
+      "temp_id": 11,
+      "size": "277*186",
+      "signature": "[class]android.widget.ViewFlipper[resource_id]com.mumu.store:id/widgetAdBannerFlipper[text]None[enabled,,]",
+      "view_str": "778a828fef5a06bc0041416e54eb8f3b",
+      "content_free_signature": "[class]android.widget.ViewFlipper[resource_id]com.mumu.store:id/widgetAdBannerFlipper"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 5,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          96,
+          122
+        ],
+        [
+          373,
+          308
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipperLayout1",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 11,
+      "temp_id": 12,
+      "size": "277*186",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetAdBannerFlipperLayout1[text]None[enabled,,]",
+      "view_str": "3c08dbbc236b6a873d69a0e873c85029",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetAdBannerFlipperLayout1"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          96,
+          122
+        ],
+        [
+          373,
+          308
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipperBg1",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 12,
+      "temp_id": 13,
+      "size": "277*186",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetAdBannerFlipperBg1[text]None[enabled,,]",
+      "view_str": "85f72cfbbfeb656d4629b279ed7a82d8",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetAdBannerFlipperBg1"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          96,
+          249
+        ],
+        [
+          373,
+          308
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipperShadow1",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 12,
+      "temp_id": 14,
+      "size": "277*59",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetAdBannerFlipperShadow1[text]None[enabled,,]",
+      "view_str": "9e4a50b2866b4bc2b835937dbd40f6eb",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetAdBannerFlipperShadow1"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          105,
+          247
+        ],
+        [
+          157,
+          299
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipperIcon1",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 12,
+      "temp_id": 15,
+      "size": "52*52",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetAdBannerFlipperIcon1[text]None[enabled,,]",
+      "view_str": "d644e2ad12048870c07260f61e61b289",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetAdBannerFlipperIcon1"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          166,
+          266
+        ],
+        [
+          226,
+          284
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipperName1",
+      "checked": false,
+      "text": "\u68a6\u5883\u62a4\u536b\u961f",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 12,
+      "temp_id": 16,
+      "size": "60*18",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetAdBannerFlipperName1[text]\u68a6\u5883\u62a4\u536b\u961f[enabled,,]",
+      "view_str": "4b49f084886238c9634ce05ae195858c",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetAdBannerFlipperName1",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "2",
+      "desc": "<button bound_box=166,266,226,284>\u68a6\u5883\u62a4\u536b\u961f</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          166,
+          286
+        ],
+        [
+          254,
+          299
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetAdBannerFlipperDesc1",
+      "checked": false,
+      "text": "\u5168\u65b0\u795e\u8bdd\u68a6\u7075\u76ae\u80a4\u4e0a\u7ebf\uff01",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 12,
+      "temp_id": 17,
+      "size": "88*13",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetAdBannerFlipperDesc1[text]\u5168\u65b0\u795e\u8bdd\u68a6\u7075\u76ae\u80a4\u4e0a\u7ebf\uff01[enabled,,]",
+      "view_str": "a1f5c7f153f5e4365f99cc5fb5ca289c",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetAdBannerFlipperDesc1",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "3",
+      "desc": "<button bound_box=166,286,254,299>\u5168\u65b0\u795e\u8bdd\u68a6\u7075\u76ae\u80a4\u4e0a\u7ebf\uff01</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u6e38\u620f\u4e2d\u5fc3",
+      "children": [
+        19
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          397,
+          102
+        ],
+        [
+          721,
+          328
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "app.lawnchair.o",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 8,
+      "temp_id": 18,
+      "size": "324*226",
+      "signature": "[class]app.lawnchair.o[resource_id]None[text]None[enabled,,]",
+      "view_str": "99c62a55ca0461a61796e69165acaaae",
+      "content_free_signature": "[class]app.lawnchair.o[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "4",
+      "desc": "<p text='\u6e38\u620f\u4e2d\u5fc3' bound_box=397,102,721,328></p>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        20,
+        21,
+        22
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          419,
+          121
+        ],
+        [
+          698,
+          309
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryLayout",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 18,
+      "temp_id": 19,
+      "size": "279*188",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryLayout[text]None[enabled,,]",
+      "view_str": "ae123b72281fb93543166b2c0dd422c7",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryLayout"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          419,
+          121
+        ],
+        [
+          698,
+          309
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryBg",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 19,
+      "temp_id": 20,
+      "size": "279*188",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryBg[text]None[enabled,,]",
+      "view_str": "77122a8f658085ebfbc6d8380e185972",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryBg"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": "\u6bcf\u65e5\u65b0\u53d1\u73b0",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          433,
+          134
+        ],
+        [
+          684,
+          156
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryTitleIv",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 19,
+      "temp_id": 21,
+      "size": "251*22",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryTitleIv[text]None[enabled,,]",
+      "view_str": "7fa5f8d3fd8c5cdf0cb93ff816f2e9ee",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryTitleIv",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "5",
+      "desc": "<p text='\u6bcf\u65e5\u65b0\u53d1\u73b0' bound_box=433,134,684,156></p>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 8,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        23,
+        26,
+        29,
+        32,
+        35,
+        38,
+        41,
+        44
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          424,
+          168
+        ],
+        [
+          693,
+          299
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridLayout",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.GridLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 19,
+      "temp_id": 22,
+      "size": "269*131",
+      "signature": "[class]android.widget.GridLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridLayout[text]None[enabled,,]",
+      "view_str": "c2525018cfc8df96a0ff11c64707638f",
+      "content_free_signature": "[class]android.widget.GridLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridLayout"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        24,
+        25
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          428,
+          168
+        ],
+        [
+          485,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid1",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 23,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid1[text]None[enabled,,]",
+      "view_str": "1a11c08ad855d13e0a00972ce473267e",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid1"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          436,
+          168
+        ],
+        [
+          476,
+          208
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon1",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 23,
+      "temp_id": 24,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon1[text]None[enabled,,]",
+      "view_str": "627d0d93bf6c114e9ef6954600432645",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon1"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          428,
+          209
+        ],
+        [
+          485,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName1",
+      "checked": false,
+      "text": "\u5927\u822a\u6d77\u65f6\u4ee3\uff1a\u4f20\u8bf4",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 23,
+      "temp_id": 25,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName1[text]\u5927\u822a\u6d77\u65f6\u4ee3\uff1a\u4f20\u8bf4[enabled,,]",
+      "view_str": "2522a9aa8fa24a7e6654ab5a2f0e6683",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName1",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "6",
+      "desc": "<button bound_box=428,209,485,223>\u5927\u822a\u6d77\u65f6\u4ee3\uff1a\u4f20\u8bf4</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        27,
+        28
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          493,
+          168
+        ],
+        [
+          550,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid2",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 26,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid2[text]None[enabled,,]",
+      "view_str": "5cb7d20e1a05f266df7d7ff80eb39910",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid2"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          501,
+          168
+        ],
+        [
+          541,
+          208
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon2",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 26,
+      "temp_id": 27,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon2[text]None[enabled,,]",
+      "view_str": "5e2a0f147a29de2802667fce42d3586e",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon2"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          493,
+          209
+        ],
+        [
+          550,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName2",
+      "checked": false,
+      "text": "\u7387\u571f\u4e4b\u6ee8",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 26,
+      "temp_id": 28,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName2[text]\u7387\u571f\u4e4b\u6ee8[enabled,,]",
+      "view_str": "edf2354681d486323f7128f9f9800a81",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName2",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "7",
+      "desc": "<button bound_box=493,209,550,223>\u7387\u571f\u4e4b\u6ee8</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        30,
+        31
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          558,
+          168
+        ],
+        [
+          615,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid3",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 29,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid3[text]None[enabled,,]",
+      "view_str": "5cad5b1de00c47d5773c72f31b73a8ab",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid3"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          566,
+          168
+        ],
+        [
+          606,
+          208
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon3",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 29,
+      "temp_id": 30,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon3[text]None[enabled,,]",
+      "view_str": "e4fa11b3cd764c348b074f73e5915be8",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon3"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          558,
+          209
+        ],
+        [
+          615,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName3",
+      "checked": false,
+      "text": "\u9f99\u65cf\uff1a\u5361\u585e\u5c14\u4e4b\u95e8",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 29,
+      "temp_id": 31,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName3[text]\u9f99\u65cf\uff1a\u5361\u585e\u5c14\u4e4b\u95e8[enabled,,]",
+      "view_str": "79f9c623c76abd2521e0a62c4d940757",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName3",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "8",
+      "desc": "<button bound_box=558,209,615,223>\u9f99\u65cf\uff1a\u5361\u585e\u5c14\u4e4b\u95e8</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        33,
+        34
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          623,
+          168
+        ],
+        [
+          680,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid4",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 32,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid4[text]None[enabled,,]",
+      "view_str": "8f784a42645e4ce933b09f092f5b063b",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid4"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          631,
+          168
+        ],
+        [
+          671,
+          208
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon4",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 32,
+      "temp_id": 33,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon4[text]None[enabled,,]",
+      "view_str": "b5fdac01911222e5c3596fab7b105c54",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon4"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          623,
+          209
+        ],
+        [
+          680,
+          223
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName4",
+      "checked": false,
+      "text": "\u9738\u4e1a",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 32,
+      "temp_id": 34,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName4[text]\u9738\u4e1a[enabled,,]",
+      "view_str": "93d1e4a30a93dbe6572df260a01f166d",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName4",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "9",
+      "desc": "<button bound_box=623,209,680,223>\u9738\u4e1a</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        36,
+        37
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          428,
+          232
+        ],
+        [
+          485,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid5",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 35,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid5[text]None[enabled,,]",
+      "view_str": "26557d5a8868521dc8d91298b89576e4",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid5"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          436,
+          232
+        ],
+        [
+          476,
+          272
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon5",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 35,
+      "temp_id": 36,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon5[text]None[enabled,,]",
+      "view_str": "8b1b56957554cedccb636b3785c3616b",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon5"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          428,
+          273
+        ],
+        [
+          485,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName5",
+      "checked": false,
+      "text": "\u9ed1\u5b50\u7684\u7bee\u7403\uff1a\u8857\u5934\u5bf9\u51b3",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 35,
+      "temp_id": 37,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName5[text]\u9ed1\u5b50\u7684\u7bee\u7403\uff1a\u8857\u5934\u5bf9\u51b3[enabled,,]",
+      "view_str": "cb04efe7c2a5add48792def7c7a33066",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName5",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "10",
+      "desc": "<button bound_box=428,273,485,287>\u9ed1\u5b50\u7684\u7bee\u7403\uff1a\u8857\u5934\u5bf9\u51b3</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        39,
+        40
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          493,
+          232
+        ],
+        [
+          550,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid6",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 38,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid6[text]None[enabled,,]",
+      "view_str": "e7d820a36c922e91c394c11fe1d00691",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid6"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          501,
+          232
+        ],
+        [
+          541,
+          272
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon6",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 38,
+      "temp_id": 39,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon6[text]None[enabled,,]",
+      "view_str": "8f6a18dbe36e0867b608170b7d8b52bf",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon6"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          493,
+          273
+        ],
+        [
+          550,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName6",
+      "checked": false,
+      "text": "\u9f99\u9b42\u65c5\u4eba",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 38,
+      "temp_id": 40,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName6[text]\u9f99\u9b42\u65c5\u4eba[enabled,,]",
+      "view_str": "c881c1d9ccf4d3a11a3d8de3e89d5c02",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName6",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "11",
+      "desc": "<button bound_box=493,273,550,287>\u9f99\u9b42\u65c5\u4eba</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        42,
+        43
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          558,
+          232
+        ],
+        [
+          615,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid7",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 41,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid7[text]None[enabled,,]",
+      "view_str": "4c708452fbff3b9758fda624392aa72f",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid7"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          566,
+          232
+        ],
+        [
+          606,
+          272
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon7",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 41,
+      "temp_id": 42,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon7[text]None[enabled,,]",
+      "view_str": "bd325227d0f191fbf9f28dfbb2ca03d4",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon7"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          558,
+          273
+        ],
+        [
+          615,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName7",
+      "checked": false,
+      "text": "\u82f1\u96c4\u6ca1\u6709\u95ea",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 41,
+      "temp_id": 43,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName7[text]\u82f1\u96c4\u6ca1\u6709\u95ea[enabled,,]",
+      "view_str": "7760b889350131434506ddab41a06e8f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName7",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "12",
+      "desc": "<button bound_box=558,273,615,287>\u82f1\u96c4\u6ca1\u6709\u95ea</button>"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        45,
+        46
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          623,
+          232
+        ],
+        [
+          680,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGrid8",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 44,
+      "size": "57*55",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid8[text]None[enabled,,]",
+      "view_str": "12656bef453388c6418a4334b8b2ed39",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]com.mumu.store:id/widgetDailyDiscoveryGrid8"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          631,
+          232
+        ],
+        [
+          671,
+          272
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridIcon8",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 44,
+      "temp_id": 45,
+      "size": "40*40",
+      "signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon8[text]None[enabled,,]",
+      "view_str": "5537eec5fe726b86dbcf7e13f3cffde0",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridIcon8"
+    },
+    {
+      "package": "com.mumu.store",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          623,
+          273
+        ],
+        [
+          680,
+          287
+        ]
+      ],
+      "resource_id": "com.mumu.store:id/widgetDailyDiscoveryGridName8",
+      "checked": false,
+      "text": "\u5bfb\u9053\u5927\u5343",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 44,
+      "temp_id": 46,
+      "size": "57*14",
+      "signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName8[text]\u5bfb\u9053\u5927\u5343[enabled,,]",
+      "view_str": "b11151664108fa94e984da76a2efadc7",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]com.mumu.store:id/widgetDailyDiscoveryGridName8",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "13",
+      "desc": "<button bound_box=623,273,680,287>\u5bfb\u9053\u5927\u5343</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u6e38\u620f\u4e2d\u5fc3",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          721,
+          102
+        ],
+        [
+          883,
+          215
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u6e38\u620f\u4e2d\u5fc3",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 47,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u6e38\u620f\u4e2d\u5fc3[enabled,,]",
+      "view_str": "1cd14fe3f3bdc4753827802936932fff",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "14",
+      "desc": "<button text='\u6e38\u620f\u4e2d\u5fc3' bound_box=721,102,883,215>\u6e38\u620f\u4e2d\u5fc3</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u95ea\u8000\uff01\u4f18\u4fca\u5c11\u5973",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          883,
+          102
+        ],
+        [
+          1045,
+          215
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u95ea\u8000\uff01\u4f18\u4fca\u5c11\u5973",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 48,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u95ea\u8000\uff01\u4f18\u4fca\u5c11\u5973[enabled,,]",
+      "view_str": "672788a01009c732bdbb21dde8e20a64",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "15",
+      "desc": "<button text='\u95ea\u8000\uff01\u4f18\u4fca\u5c11\u5973' bound_box=883,102,1045,215>\u95ea\u8000\uff01\u4f18\u4fca\u5c11\u5973</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u6211\u7684\u8bb0\u8d26\u672c",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1045,
+          102
+        ],
+        [
+          1207,
+          215
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u6211\u7684\u8bb0\u8d26\u672c",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 49,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u6211\u7684\u8bb0\u8d26\u672c[enabled,,]",
+      "view_str": "55b7c0400d13ba787b39832a1763c32f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "16",
+      "desc": "<button text='\u6211\u7684\u8bb0\u8d26\u672c' bound_box=1045,102,1207,215>\u6211\u7684\u8bb0\u8d26\u672c</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "ATX",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          721,
+          215
+        ],
+        [
+          883,
+          328
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "ATX",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 50,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]ATX[enabled,,]",
+      "view_str": "f7a1de80540c4af0bb3c8c2eb609c9e8",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "17",
+      "desc": "<button text='ATX' bound_box=721,215,883,328>ATX</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u534e\u4e3a\u5e94\u7528\u5e02\u573a",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          883,
+          215
+        ],
+        [
+          1045,
+          328
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u534e\u4e3a\u5e94\u7528\u5e02\u573a",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 51,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u534e\u4e3a\u5e94\u7528\u5e02\u573a[enabled,,]",
+      "view_str": "4b64bb2d03c5d25fa0ad3edea99d3b9a",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "18",
+      "desc": "<button text='\u534e\u4e3a\u5e94\u7528\u5e02\u573a' bound_box=883,215,1045,328>\u534e\u4e3a\u5e94\u7528\u5e02\u573a</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "Shattered Pixel Dungeon",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1045,
+          215
+        ],
+        [
+          1207,
+          328
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Shattered Pi...",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 52,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]Shattered Pi...[enabled,,]",
+      "view_str": "e4a549229efbdd98c58fc1697774db13",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "19",
+      "desc": "<button text='Shattered Pixel Dungeon' bound_box=1045,215,1207,328>Shattered Pi...</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "Yosemite",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          73,
+          328
+        ],
+        [
+          235,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Yosemite",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 53,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]Yosemite[enabled,,]",
+      "view_str": "95a402da2e37ae90f39866043a0cd771",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "20",
+      "desc": "<button text='Yosemite' bound_box=73,328,235,441>Yosemite</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "PocoService",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          235,
+          328
+        ],
+        [
+          397,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "PocoService",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 54,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]PocoService[enabled,,]",
+      "view_str": "b5dcb74996d1468b72be126961dcdbe8",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "21",
+      "desc": "<button text='PocoService' bound_box=235,328,397,441>PocoService</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u4eca\u65e5\u5934\u6761",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          397,
+          328
+        ],
+        [
+          559,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u4eca\u65e5\u5934\u6761",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 55,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u4eca\u65e5\u5934\u6761[enabled,,]",
+      "view_str": "066742e66e66e9cf72d9b3a9f04d624f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "22",
+      "desc": "<button text='\u4eca\u65e5\u5934\u6761' bound_box=397,328,559,441>\u4eca\u65e5\u5934\u6761</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u79fb\u52a8\u5e94\u7528\u5f00\u53d1\u8bfe\u7a0bAPP",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          559,
+          328
+        ],
+        [
+          721,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u79fb\u52a8\u5e94\u7528\u5f00\u53d1\u8bfe\u7a0bAPP",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 56,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u79fb\u52a8\u5e94\u7528\u5f00\u53d1\u8bfe\u7a0bAPP[enabled,,]",
+      "view_str": "4c577a36d566a44ff6b62cddb680aa39",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "23",
+      "desc": "<button text='\u79fb\u52a8\u5e94\u7528\u5f00\u53d1\u8bfe\u7a0bAPP' bound_box=559,328,721,441>\u79fb\u52a8\u5e94\u7528\u5f00\u53d1\u8bfe\u7a0bAPP</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u54d4\u54e9\u54d4\u54e9",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          721,
+          328
+        ],
+        [
+          883,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u54d4\u54e9\u54d4\u54e9",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 57,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u54d4\u54e9\u54d4\u54e9[enabled,,]",
+      "view_str": "8ccf44658bbf7f7d24907d124fc05e1e",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "24",
+      "desc": "<button text='\u54d4\u54e9\u54d4\u54e9' bound_box=721,328,883,441>\u54d4\u54e9\u54d4\u54e9</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u6d4f\u89c8\u5668",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          883,
+          328
+        ],
+        [
+          1045,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u6d4f\u89c8\u5668",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 58,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u6d4f\u89c8\u5668[enabled,,]",
+      "view_str": "82300804427fe3dc658bae5830821fa4",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "25",
+      "desc": "<button text='\u6d4f\u89c8\u5668' bound_box=883,328,1045,441>\u6d4f\u89c8\u5668</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u65e5\u5b50\u8bb0\u8d26",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1045,
+          328
+        ],
+        [
+          1207,
+          441
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u65e5\u5b50\u8bb0\u8d26",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 59,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u65e5\u5b50\u8bb0\u8d26[enabled,,]",
+      "view_str": "b35c7ca1b8a61e11b166a27c5cfba91f",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "26",
+      "desc": "<button text='\u65e5\u5b50\u8bb0\u8d26' bound_box=1045,328,1207,441>\u65e5\u5b50\u8bb0\u8d26</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "Alkaa",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          73,
+          441
+        ],
+        [
+          235,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Alkaa",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 60,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]Alkaa[enabled,,]",
+      "view_str": "818e520603220488fc783eb2c95aa222",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "27",
+      "desc": "<button text='Alkaa' bound_box=73,441,235,554>Alkaa</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u8ba1\u7b97\u5668",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          235,
+          441
+        ],
+        [
+          397,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u8ba1\u7b97\u5668",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 61,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u8ba1\u7b97\u5668[enabled,,]",
+      "view_str": "bf022db021badbbbb767cc4d2bfee874",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "28",
+      "desc": "<button text='\u8ba1\u7b97\u5668' bound_box=235,441,397,554>\u8ba1\u7b97\u5668</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u871c\u8702\u8bb0\u8d26",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          397,
+          441
+        ],
+        [
+          559,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u871c\u8702\u8bb0\u8d26",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 62,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u871c\u8702\u8bb0\u8d26[enabled,,]",
+      "view_str": "da491f3cf1353791e9adf859a962ec36",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "29",
+      "desc": "<button text='\u871c\u8702\u8bb0\u8d26' bound_box=397,441,559,554>\u871c\u8702\u8bb0\u8d26</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "NewPipe",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          559,
+          441
+        ],
+        [
+          721,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "NewPipe",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 63,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]NewPipe[enabled,,]",
+      "view_str": "ecd8a3f6638869a6153ec4133ab4405a",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "30",
+      "desc": "<button text='NewPipe' bound_box=559,441,721,554>NewPipe</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u7ef4\u57fa\u767e\u79d1\u5185\u6d4b\u7248",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          721,
+          441
+        ],
+        [
+          883,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u7ef4\u57fa\u767e\u79d1\u5185\u6d4b\u7248",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 64,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u7ef4\u57fa\u767e\u79d1\u5185\u6d4b\u7248[enabled,,]",
+      "view_str": "126b8aea3535fc834a159626aa550a71",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "31",
+      "desc": "<button text='\u7ef4\u57fa\u767e\u79d1\u5185\u6d4b\u7248' bound_box=721,441,883,554>\u7ef4\u57fa\u767e\u79d1\u5185\u6d4b\u7248</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "AntennaPod",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          883,
+          441
+        ],
+        [
+          1045,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "AntennaPod",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 65,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]AntennaPod[enabled,,]",
+      "view_str": "5e215031dc9124492d63605267dc4ce6",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "32",
+      "desc": "<button text='AntennaPod' bound_box=883,441,1045,554>AntennaPod</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "DroidBot",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1045,
+          441
+        ],
+        [
+          1207,
+          554
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "  DroidBot",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 8,
+      "temp_id": 66,
+      "size": "162*113",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]  DroidBot[enabled,,]",
+      "view_str": "ca90372e21cb834e046201ffa8590fc5",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "33",
+      "desc": "<button text='DroidBot' bound_box=1045,441,1207,554>  DroidBot</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": "\u4e3b\u5c4f\u5e55",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 67,
+      "size": "1280*684",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "ad3f4e12e457277a890a9e5ab53d243d",
+      "content_free_signature": "[class]android.view.View[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "34",
+      "desc": "<p text='\u4e3b\u5c4f\u5e55' bound_box=0,36,1280,720></p>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        69
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          80
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/mumu_search_bar",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 68,
+      "size": "1280*44",
+      "signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/mumu_search_bar[text]None[enabled,,]",
+      "view_str": "2467e567f81181eaeaa9fb2d3ffee8c2",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/mumu_search_bar"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        70
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          80
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/searchRoot",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 68,
+      "temp_id": 69,
+      "size": "1280*44",
+      "signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/searchRoot[text]None[enabled,,]",
+      "view_str": "998b3347f222a5e16d8bbf9f2684c79b",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/searchRoot"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        71,
+        87
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          336,
+          36
+        ],
+        [
+          944,
+          80
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/searchBar",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 69,
+      "temp_id": 70,
+      "size": "608*44",
+      "signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/searchBar[text]None[enabled,,]",
+      "view_str": "83dc15d70dc0b7154ebce3a00ece4ede",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/searchBar"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        72,
+        77,
+        82
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          336,
+          36
+        ],
+        [
+          911,
+          80
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/searchAdListView",
+      "checked": false,
+      "text": null,
+      "class": "androidx.recyclerview.widget.RecyclerView",
+      "scrollable": true,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 70,
+      "temp_id": 71,
+      "size": "575*44",
+      "signature": "[class]androidx.recyclerview.widget.RecyclerView[resource_id]app.lawnchair:id/searchAdListView[text]None[enabled,,]",
+      "view_str": "ec98fa49c69b29c429422f2bed254812",
+      "content_free_signature": "[class]androidx.recyclerview.widget.RecyclerView[resource_id]app.lawnchair:id/searchAdListView",
+      "allowed_actions": [
+        "scroll up",
+        "scroll down"
+      ],
+      "special_attrs": [],
+      "local_id": "35",
+      "desc": "<scrollbar bound_box=336,36,911,80></scrollbar>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 4,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          342,
+          36
+        ],
+        [
+          911,
+          42
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 71,
+      "temp_id": 72,
+      "size": "569*6",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "3322f18a07c6969bfe8f7896e5a23355",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          342,
+          36
+        ],
+        [
+          374,
+          42
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 72,
+      "temp_id": 73,
+      "size": "32*6",
+      "signature": "[class]android.widget.ImageView[resource_id]None[text]None[enabled,,]",
+      "view_str": "b239c55849b7c4dd474cf3ff6d74c84e",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          374,
+          36
+        ],
+        [
+          465,
+          42
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u68a6\u5883\u62a4\u536b\u961f",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 72,
+      "temp_id": 74,
+      "size": "91*6",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u68a6\u5883\u62a4\u536b\u961f[enabled,,]",
+      "view_str": "5e043c0d5ceb3465e0a7726acca31cdb",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          465,
+          36
+        ],
+        [
+          466,
+          33
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 72,
+      "temp_id": 75,
+      "size": "1*-3",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "a3e5e12ea6e69d9ae7075516c1be21bb",
+      "content_free_signature": "[class]android.view.View[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          466,
+          36
+        ],
+        [
+          658,
+          42
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u4e0b\u8f7d\u62bd5070\u663e\u5361&\u4eac\u4e1c\u5361\uff01",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 72,
+      "temp_id": 76,
+      "size": "192*6",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u4e0b\u8f7d\u62bd5070\u663e\u5361&\u4eac\u4e1c\u5361\uff01[enabled,,]",
+      "view_str": "f0f3c50564942153bc6a7bc5cd470e71",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 4,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        78,
+        79,
+        80,
+        81
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          342,
+          42
+        ],
+        [
+          911,
+          74
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 71,
+      "temp_id": 77,
+      "size": "569*32",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "7d4da4f20bac6a1e3bfcc58dc654aeb3",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          342,
+          42
+        ],
+        [
+          374,
+          74
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 77,
+      "temp_id": 78,
+      "size": "32*32",
+      "signature": "[class]android.widget.ImageView[resource_id]None[text]None[enabled,,]",
+      "view_str": "b239c55849b7c4dd474cf3ff6d74c84e",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          374,
+          42
+        ],
+        [
+          450,
+          74
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u5927\u8bdd\u897f\u6e38",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 77,
+      "temp_id": 79,
+      "size": "76*32",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u5927\u8bdd\u897f\u6e38[enabled,,]",
+      "view_str": "dd77f88e51b430b870b614d7ef2c61bf",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "36",
+      "desc": "<button bound_box=374,42,450,74>\u5927\u8bdd\u897f\u6e38</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          450,
+          50
+        ],
+        [
+          451,
+          65
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 77,
+      "temp_id": 80,
+      "size": "1*15",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "a3e5e12ea6e69d9ae7075516c1be21bb",
+      "content_free_signature": "[class]android.view.View[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          451,
+          42
+        ],
+        [
+          617,
+          74
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u4ea4\u6613\u65b0\u670d\u3010\u9526\u745f\u5e74\u534e\u3011",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 77,
+      "temp_id": 81,
+      "size": "166*32",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u4ea4\u6613\u65b0\u670d\u3010\u9526\u745f\u5e74\u534e\u3011[enabled,,]",
+      "view_str": "6883b98f6de82166a56b2738b086ea86",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "37",
+      "desc": "<button bound_box=451,42,617,74>\u4ea4\u6613\u65b0\u670d\u3010\u9526\u745f\u5e74\u534e\u3011</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 4,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        83,
+        84,
+        85,
+        86
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          342,
+          74
+        ],
+        [
+          911,
+          80
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 71,
+      "temp_id": 82,
+      "size": "569*6",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "83e04ba7fd9e4487421fc7199b4ab727",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          342,
+          74
+        ],
+        [
+          374,
+          80
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 82,
+      "temp_id": 83,
+      "size": "32*6",
+      "signature": "[class]android.widget.ImageView[resource_id]None[text]None[enabled,,]",
+      "view_str": "b239c55849b7c4dd474cf3ff6d74c84e",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          374,
+          74
+        ],
+        [
+          450,
+          80
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u70c8\u7130\u89c9\u9192",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 82,
+      "temp_id": 84,
+      "size": "76*6",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u70c8\u7130\u89c9\u9192[enabled,,]",
+      "view_str": "d3350e0612a8447e7874433d9a5ca549",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          450,
+          82
+        ],
+        [
+          451,
+          80
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 82,
+      "temp_id": 85,
+      "size": "1*-2",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "a3e5e12ea6e69d9ae7075516c1be21bb",
+      "content_free_signature": "[class]android.view.View[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          451,
+          74
+        ],
+        [
+          690,
+          80
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u8054\u52a8\u8bdb\u4ed9\u52a8\u753b\uff0c\u8ba2\u9605\u8d62\u82f9\u679cipad\uff01",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 82,
+      "temp_id": 86,
+      "size": "239*6",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u8054\u52a8\u8bdb\u4ed9\u52a8\u753b\uff0c\u8ba2\u9605\u8d62\u82f9\u679cipad\uff01[enabled,,]",
+      "view_str": "0790e42b7cd0595f6a392b4474c1dc4a",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          911,
+          46
+        ],
+        [
+          935,
+          70
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/searchIcon",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 70,
+      "temp_id": 87,
+      "size": "24*24",
+      "signature": "[class]android.widget.ImageView[resource_id]app.lawnchair:id/searchIcon[text]None[enabled,,]",
+      "view_str": "458f58529db838fdc950b609fbfb6410",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]app.lawnchair:id/searchIcon"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          562
+        ],
+        [
+          1280,
+          592
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/page_indicator",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 88,
+      "size": "1280*30",
+      "signature": "[class]android.view.View[resource_id]app.lawnchair:id/page_indicator[text]None[enabled,,]",
+      "view_str": "fdab0aef0ed0e1b2e7a3281c5acffaf8",
+      "content_free_signature": "[class]android.view.View[resource_id]app.lawnchair:id/page_indicator"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        90,
+        96
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          592
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/hotseat",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 89,
+      "size": "1280*128",
+      "signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/hotseat[text]None[enabled,,]",
+      "view_str": "30c279536a5d1277b9dcf4e65b532015",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/hotseat"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 5,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          403,
+          629
+        ],
+        [
+          877,
+          689
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 89,
+      "temp_id": 90,
+      "size": "474*60",
+      "signature": "[class]android.view.ViewGroup[resource_id]None[text]None[enabled,,]",
+      "view_str": "6e449c6b17a8c8698a422660a01d958a",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u8bbe\u7f6e",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          403,
+          629
+        ],
+        [
+          482,
+          689
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u8bbe\u7f6e",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 90,
+      "temp_id": 91,
+      "size": "79*60",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u8bbe\u7f6e[enabled,,]",
+      "view_str": "c989af66c65e404034c852be1aa2d1b7",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "38",
+      "desc": "<button text='\u8bbe\u7f6e' bound_box=403,629,482,689>\u8bbe\u7f6e</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u56fe\u5e93",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          482,
+          629
+        ],
+        [
+          561,
+          689
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u56fe\u5e93",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 90,
+      "temp_id": 92,
+      "size": "79*60",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u56fe\u5e93[enabled,,]",
+      "view_str": "2cef0e2c446cb75a45b1578a96ae1b21",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "39",
+      "desc": "<button text='\u56fe\u5e93' bound_box=482,629,561,689>\u56fe\u5e93</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u6587\u4ef6",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          561,
+          629
+        ],
+        [
+          640,
+          689
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u6587\u4ef6",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 90,
+      "temp_id": 93,
+      "size": "79*60",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u6587\u4ef6[enabled,,]",
+      "view_str": "e6d2fb1c728a14f35d5cd6a0a1421f89",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "40",
+      "desc": "<button text='\u6587\u4ef6' bound_box=561,629,640,689>\u6587\u4ef6</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u5e94\u7528\u5206\u8eab",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          719,
+          629
+        ],
+        [
+          798,
+          689
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u5e94\u7528\u5206\u8eab",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 90,
+      "temp_id": 94,
+      "size": "79*60",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u5e94\u7528\u5206\u8eab[enabled,,]",
+      "view_str": "e1c4c77f1c729f8b23c40f466fd3132b",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "41",
+      "desc": "<button text='\u5e94\u7528\u5206\u8eab' bound_box=719,629,798,689>\u5e94\u7528\u5206\u8eab</button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u6587\u4ef6\u5939\uff1a\u5c0f\u5de5\u5177\uff0c2 \u4e2a\u9879\u76ee",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          798,
+          629
+        ],
+        [
+          877,
+          689
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 90,
+      "temp_id": 95,
+      "size": "79*60",
+      "signature": "[class]android.widget.FrameLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "df9f91872a91d026fd6c37d5651ceecd",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "42",
+      "desc": "<button text='\u6587\u4ef6\u5939\uff1a\u5c0f\u5de5\u5177\uff0c2 \u4e2a\u9879\u76ee' bound_box=798,629,877,689></button>"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          402,
+          725
+        ],
+        [
+          878,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 89,
+      "temp_id": 96,
+      "size": "476*-5",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "299b2bc44ce1eb4fe4b7947c621b3227",
+      "content_free_signature": "[class]android.view.View[resource_id]None"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        98
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "app.lawnchair:id/mumu_root_view",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 3,
+      "temp_id": 97,
+      "size": "1280*684",
+      "signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/mumu_root_view[text]None[enabled,,]",
+      "view_str": "828e908d1a589631ad277e47602651fe",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]app.lawnchair:id/mumu_root_view"
+    },
+    {
+      "package": "app.lawnchair",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 97,
+      "temp_id": 98,
+      "size": "1280*684",
+      "signature": "[class]android.view.ViewGroup[resource_id]None[text]None[enabled,,]",
+      "view_str": "d72c63627d9ee0825ba180817ddcd1a3",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]None"
+    }
+  ]
+}

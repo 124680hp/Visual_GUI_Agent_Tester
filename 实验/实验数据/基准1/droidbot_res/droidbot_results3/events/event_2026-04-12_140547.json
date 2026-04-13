@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_140547",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u66f4\u591a\u9009\u9879",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1208,
+          48
+        ],
+        [
+          1280,
+          120
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar_button_show_overflow_menu",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 613,
+      "temp_id": 617,
+      "size": "72*72",
+      "signature": "[class]android.widget.ImageView[resource_id]org.wikipedia.alpha:id/page_toolbar_button_show_overflow_menu[text]None[enabled,,]",
+      "view_str": "9bc8c9f20e880fcbd43b7b48b7c5ddc0",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]org.wikipedia.alpha:id/page_toolbar_button_show_overflow_menu",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "285",
+      "desc": "<button text='\u66f4\u591a\u9009\u9879' bound_box=1208,48,1280,120></button>"
+    }
+  },
+  "start_state": "c8df3ead785398b4f29da71704aec6c5",
+  "stop_state": "c8df3ead785398b4f29da71704aec6c5",
+  "event_str": "TouchEvent(state=c8df3ead785398b4f29da71704aec6c5, view=9bc8c9f20e880fcbd43b7b48b7c5ddc0(PageActivity/ImageView-))"
+}

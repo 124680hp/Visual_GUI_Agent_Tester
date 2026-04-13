@@ -1,0 +1,57 @@
+{
+  "tag": "2026-04-12_135359",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "330px-%E5%B7%A6%EF%BC%9A%E7%9F%B3%E5%AE%B6%E5%BA%84%E9%9B%86%E4%B8%AD%E8%90%A5%E7%A4%BA%E6%84%8F%E5%9B%BE_%E5%8F%B3%EF%BC%9A%E6%97%A5%E5%86%9B%E8%81%8C%E5%91%98%E8%97%8F%E6%9C%AC%E5%8E%9A%E5%BE%B7%EF%BC%88%E5%8F%B3%EF%BC%89%E4%B8%8E%E5%90%8C%E4%BA%8B",
+      "children": [
+        120
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          477,
+          624
+        ],
+        [
+          688,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 118,
+      "temp_id": 119,
+      "size": "211*96",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "b04bbaef8e67f466c4612801c1234c2e",
+      "content_free_signature": "[class]android.view.View[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "80",
+      "desc": "<button text='330px-%E5%B7%A6%EF%BC%9A%E7%9F%B3%E5%AE%B6%E5%BA%84%E9%9B%86%E4%B8%AD%E8%90%A5%E7%A4%BA%E6%84%8F%E5%9B%BE_%E5%8F%B3%EF%BC%9A%E6%97%A5%E5%86%9B%E8%81%8C%E5%91%98%E8%97%8F%E6%9C%AC%E5%8E%9A%E5%BE%B7%EF%BC%88%E5%8F%B3%EF%BC%89%E4%B8%8E%E5%90%8C%E4%BA%8B' bound_box=477,624,688,720></button>"
+    }
+  },
+  "start_state": "b5836821153ee73368efce32917f4ed8",
+  "stop_state": "c8df3ead785398b4f29da71704aec6c5",
+  "event_str": "TouchEvent(state=b5836821153ee73368efce32917f4ed8, view=b04bbaef8e67f466c4612801c1234c2e(PageActivity/View-))"
+}

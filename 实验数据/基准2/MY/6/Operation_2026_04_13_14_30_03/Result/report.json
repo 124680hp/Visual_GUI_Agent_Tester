@@ -1,0 +1,419 @@
+{
+  "total_steps": 21,
+  "crashes": 0,
+  "activity_coverage": {
+    "total": 1,
+    "details": [
+      "com.escodro.alkaa.MainActivity"
+    ]
+  },
+  "time_metrics": {
+    "total_time": 787.49,
+    "average_step_time": 36.87,
+    "step_timings": [
+      44.4,
+      26.76,
+      28.45,
+      30.46,
+      28.91,
+      33.71,
+      28.48,
+      33.31,
+      33.33,
+      46.2,
+      52.83,
+      46.97,
+      35.19,
+      33.33,
+      35.17,
+      51.79,
+      36.54,
+      36.3,
+      41.0,
+      38.1,
+      33.11
+    ]
+  },
+  "test_steps": [
+    {
+      "step": 0,
+      "action": [
+        "click.65.285"
+      ],
+      "previous_activity": "",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "f8fa25d7",
+      "screenshot": "../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image0.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image0.png",
+      "operation_img": "../OperationImage/Operation0.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image0.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 44.4,
+      "timestamp": "2026-04-13T14:31:04.158946"
+    },
+    {
+      "step": 1,
+      "action": [
+        "click.1213.654"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "aefc657c",
+      "screenshot": "../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image1.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image1.png",
+      "operation_img": "../OperationImage/Operation1.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image1.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 26.76,
+      "timestamp": "2026-04-13T14:31:31.433869"
+    },
+    {
+      "step": 2,
+      "action": [
+        "text.TestCategory"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "770c5994",
+      "screenshot": "../ScreenShot/ScreenShot4.png,../ScreenShot/ScreenShot5.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image2.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image2.png",
+      "operation_img": "../OperationImage/Operation2.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image2.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 28.45,
+      "timestamp": "2026-04-13T14:32:00.437971"
+    },
+    {
+      "step": 3,
+      "action": [
+        "click.219.541"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "010534d5",
+      "screenshot": "../ScreenShot/ScreenShot6.png,../ScreenShot/ScreenShot7.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image3.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image3.png",
+      "operation_img": "../OperationImage/Operation3.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image3.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 30.46,
+      "timestamp": "2026-04-13T14:32:31.445110"
+    },
+    {
+      "step": 4,
+      "action": [
+        "click.499.856"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "6822c43e",
+      "screenshot": "../ScreenShot/ScreenShot8.png,../ScreenShot/ScreenShot9.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image4.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image4.png",
+      "operation_img": "../OperationImage/Operation4.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image4.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 28.91,
+      "timestamp": "2026-04-13T14:33:00.947274"
+    },
+    {
+      "step": 5,
+      "action": [
+        "keyevent.ENTER"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "6822c43e",
+      "screenshot": "../ScreenShot/ScreenShot10.png,../ScreenShot/ScreenShot11.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image5.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image5.png",
+      "operation_img": "../OperationImage/Operation5.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image5.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 33.71,
+      "timestamp": "2026-04-13T14:33:35.212186"
+    },
+    {
+      "step": 6,
+      "action": [
+        "click.640.860"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "62e1dbce",
+      "screenshot": "../ScreenShot/ScreenShot12.png,../ScreenShot/ScreenShot13.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image6.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image6.png",
+      "operation_img": "../OperationImage/Operation6.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image6.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 28.48,
+      "timestamp": "2026-04-13T14:34:04.219254"
+    },
+    {
+      "step": 7,
+      "action": [
+        "click.219.560"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "15b1af3e",
+      "screenshot": "../ScreenShot/ScreenShot14.png,../ScreenShot/ScreenShot15.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image7.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image7.png",
+      "operation_img": "../OperationImage/Operation7.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image7.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 33.31,
+      "timestamp": "2026-04-13T14:34:38.061243"
+    },
+    {
+      "step": 8,
+      "action": [
+        "click.640.629"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "15b1af3e",
+      "screenshot": "../ScreenShot/ScreenShot16.png,../ScreenShot/ScreenShot17.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image8.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image8.png",
+      "operation_img": "../OperationImage/Operation8.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image8.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 33.33,
+      "timestamp": "2026-04-13T14:35:11.926417"
+    },
+    {
+      "step": 9,
+      "action": [
+        "click.700.512"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "dceb66ad",
+      "screenshot": "../ScreenShot/ScreenShot18.png,../ScreenShot/ScreenShot19.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image9.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image9.png",
+      "operation_img": "../OperationImage/Operation9.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image9.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 46.2,
+      "timestamp": "2026-04-13T14:35:58.653605"
+    },
+    {
+      "step": 10,
+      "action": [
+        "click.225.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "e7e3bc0b",
+      "screenshot": "../ScreenShot/ScreenShot20.png,../ScreenShot/ScreenShot21.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image10.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image10.png",
+      "operation_img": "../OperationImage/Operation10.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image10.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 52.83,
+      "timestamp": "2026-04-13T14:36:52.032186"
+    },
+    {
+      "step": 11,
+      "action": [
+        "click.295.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "b855f8b2",
+      "screenshot": "../ScreenShot/ScreenShot22.png,../ScreenShot/ScreenShot23.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image11.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image11.png",
+      "operation_img": "../OperationImage/Operation11.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image11.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 46.97,
+      "timestamp": "2026-04-13T14:37:39.564524"
+    },
+    {
+      "step": 12,
+      "action": [
+        "click.310.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "e9e0153f",
+      "screenshot": "../ScreenShot/ScreenShot24.png,../ScreenShot/ScreenShot25.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image12.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image12.png",
+      "operation_img": "../OperationImage/Operation12.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image12.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 35.19,
+      "timestamp": "2026-04-13T14:38:15.296887"
+    },
+    {
+      "step": 13,
+      "action": [
+        "click.280.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "6748922d",
+      "screenshot": "../ScreenShot/ScreenShot26.png,../ScreenShot/ScreenShot27.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image13.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image13.png",
+      "operation_img": "../OperationImage/Operation13.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image13.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 33.33,
+      "timestamp": "2026-04-13T14:38:49.162503"
+    },
+    {
+      "step": 14,
+      "action": [
+        "click.240.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "d5da7a4f",
+      "screenshot": "../ScreenShot/ScreenShot28.png,../ScreenShot/ScreenShot29.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image14.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image14.png",
+      "operation_img": "../OperationImage/Operation14.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image14.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 35.17,
+      "timestamp": "2026-04-13T14:39:24.899839"
+    },
+    {
+      "step": 15,
+      "action": [
+        "click.410.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "431329ea",
+      "screenshot": "../ScreenShot/ScreenShot30.png,../ScreenShot/ScreenShot31.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image15.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image15.png",
+      "operation_img": "../OperationImage/Operation15.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image15.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 51.79,
+      "timestamp": "2026-04-13T14:40:17.297183"
+    },
+    {
+      "step": 16,
+      "action": [
+        "click.450.650"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "6a632247",
+      "screenshot": "../ScreenShot/ScreenShot32.png,../ScreenShot/ScreenShot33.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image16.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image16.png",
+      "operation_img": "../OperationImage/Operation16.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image16.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 36.54,
+      "timestamp": "2026-04-13T14:40:54.382547"
+    },
+    {
+      "step": 17,
+      "action": [
+        "click.700.512"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "d8510ab8",
+      "screenshot": "../ScreenShot/ScreenShot34.png,../ScreenShot/ScreenShot35.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image17.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image17.png",
+      "operation_img": "../OperationImage/Operation17.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image17.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 36.3,
+      "timestamp": "2026-04-13T14:41:31.215784"
+    },
+    {
+      "step": 18,
+      "action": [
+        "click.226.775"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "5b249d28",
+      "screenshot": "../ScreenShot/ScreenShot36.png,../ScreenShot/ScreenShot37.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image18.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image18.png",
+      "operation_img": "../OperationImage/Operation18.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image18.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 41.0,
+      "timestamp": "2026-04-13T14:42:12.787709"
+    },
+    {
+      "step": 19,
+      "action": [
+        "click.195.475"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "684a1bc6",
+      "screenshot": "../ScreenShot/ScreenShot38.png,../ScreenShot/ScreenShot39.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image19.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image19.png",
+      "operation_img": "../OperationImage/Operation19.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image19.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 38.1,
+      "timestamp": "2026-04-13T14:42:51.467094"
+    },
+    {
+      "step": 20,
+      "action": [
+        "click.226.775"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "b5c25f54",
+      "screenshot": "../ScreenShot/ScreenShot40.png,../ScreenShot/ScreenShot41.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image20.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image20.png",
+      "operation_img": "../OperationImage/Operation20.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image20.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 33.11,
+      "timestamp": "2026-04-13T14:43:25.127653"
+    }
+  ],
+  "mermaid_flow": "flowchart TD\n    f8fa25d7 -- ['click.65.285'] --> aefc657c\n    aefc657c -- ['click.1213.654'] --> 770c5994\n    770c5994 -- ['text.TestCategory'] --> 010534d5\n    010534d5 -- ['click.219.541'] --> 6822c43e\n    6822c43e -- ['keyevent.ENTER'] --> 62e1dbce\n    62e1dbce -- ['click.640.860'] --> 15b1af3e\n    15b1af3e -- ['click.640.629'] --> dceb66ad\n    dceb66ad -- ['click.700.512'] --> e7e3bc0b\n    e7e3bc0b -- ['click.225.770'] --> b855f8b2\n    b855f8b2 -- ['click.295.770'] --> e9e0153f\n    e9e0153f -- ['click.310.770'] --> 6748922d\n    6748922d -- ['click.280.770'] --> d5da7a4f\n    d5da7a4f -- ['click.240.770'] --> 431329ea\n    431329ea -- ['click.410.770'] --> 6a632247\n    6a632247 -- ['click.450.650'] --> d8510ab8\n    d8510ab8 -- ['click.700.512'] --> 5b249d28\n    5b249d28 -- ['click.226.775'] --> 684a1bc6\n    684a1bc6 -- ['click.195.475'] --> b5c25f54",
+  "mermaid_nodes": "flowchart TD\n    f8fa25d7[com.escodro.alkaa.MainActivity(2:30 | Tasks | Te: | More | Se)(../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png)(1)]\n    aefc657c[com.escodro.alkaa.MainActivity(2:31 | Tasks | Categories | Ca)(../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png)(1)]\n    770c5994[com.escodro.alkaa.MainActivity(2:31 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot4.png,../ScreenShot/ScreenShot5.png)(1)]\n    010534d5[com.escodro.alkaa.MainActivity(2:31 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot6.png,../ScreenShot/ScreenShot7.png)(1)]\n    6822c43e[com.escodro.alkaa.MainActivity(2:32 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot8.png,../ScreenShot/ScreenShot9.png)(2)]\n    62e1dbce[com.escodro.alkaa.MainActivity(2:33 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot12.png,../ScreenShot/ScreenShot13.png)(1)]\n    15b1af3e[com.escodro.alkaa.MainActivity(2:34 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot14.png,../ScreenShot/ScreenShot15.png)(2)]\n    dceb66ad[com.escodro.alkaa.MainActivity(2:35 | Tasks | Categories | Ca)(../ScreenShot/ScreenShot18.png,../ScreenShot/ScreenShot19.png)(1)]\n    e7e3bc0b[com.escodro.alkaa.MainActivity(2:35 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot20.png,../ScreenShot/ScreenShot21.png)(1)]\n    b855f8b2[com.escodro.alkaa.MainActivity(2:36 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot22.png,../ScreenShot/ScreenShot23.png)(1)]\n    e9e0153f[com.escodro.alkaa.MainActivity(2:37 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot24.png,../ScreenShot/ScreenShot25.png)(1)]\n    6748922d[com.escodro.alkaa.MainActivity(2:38 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot26.png,../ScreenShot/ScreenShot27.png)(1)]\n    d5da7a4f[com.escodro.alkaa.MainActivity(2:38 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot28.png,../ScreenShot/ScreenShot29.png)(1)]\n    431329ea[com.escodro.alkaa.MainActivity(2:39 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot30.png,../ScreenShot/ScreenShot31.png)(1)]\n    6a632247[com.escodro.alkaa.MainActivity(2:40 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot32.png,../ScreenShot/ScreenShot33.png)(1)]\n    d8510ab8[com.escodro.alkaa.MainActivity(2:40 | Tasks | Categories | Ca)(../ScreenShot/ScreenShot34.png,../ScreenShot/ScreenShot35.png)(1)]\n    5b249d28[com.escodro.alkaa.MainActivity(2:41 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot36.png,../ScreenShot/ScreenShot37.png)(1)]\n    684a1bc6[com.escodro.alkaa.MainActivity(2:42 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot38.png,../ScreenShot/ScreenShot39.png)(1)]\n    b5c25f54[com.escodro.alkaa.MainActivity(2:42 | Tasks | Categories | Pe)(../ScreenShot/ScreenShot40.png,../ScreenShot/ScreenShot41.png)(1)]"
+}

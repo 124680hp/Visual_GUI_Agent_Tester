@@ -1,0 +1,49 @@
+{
+  "tag": "2026-04-12_132009",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_web_view",
+      "checked": false,
+      "text": null,
+      "class": "android.webkit.WebView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 9,
+      "temp_id": 11,
+      "size": "1280*684",
+      "signature": "[class]android.webkit.WebView[resource_id]org.wikipedia.alpha:id/page_web_view[text]None[enabled,,]",
+      "view_str": "a00216af8cf34fbb5803d62f55653aef",
+      "content_free_signature": "[class]android.webkit.WebView[resource_id]org.wikipedia.alpha:id/page_web_view"
+    }
+  },
+  "start_state": "d17c5dd61a6b5d7e6eb6aff6a2c6c681",
+  "stop_state": "265b08baef355b55b3dde79e5d63a9e8",
+  "event_str": "TouchEvent(state=d17c5dd61a6b5d7e6eb6aff6a2c6c681, view=a00216af8cf34fbb5803d62f55653aef(PageActivity/WebView-))"
+}

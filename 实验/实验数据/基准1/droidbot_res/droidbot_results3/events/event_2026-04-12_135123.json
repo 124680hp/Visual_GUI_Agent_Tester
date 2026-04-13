@@ -1,0 +1,11 @@
+{
+  "tag": "2026-04-12_135123",
+  "event": {
+    "event_type": "kill_app",
+    "log_lines": null,
+    "stop_intent": "am force-stop org.wikipedia.alpha"
+  },
+  "start_state": "65a2f3fdefc5fd42a203d6b4513bebe0",
+  "stop_state": "fe1fe9e8c92c188912a4e2fcbefa6b33",
+  "event_str": "KillAppEvent()"
+}

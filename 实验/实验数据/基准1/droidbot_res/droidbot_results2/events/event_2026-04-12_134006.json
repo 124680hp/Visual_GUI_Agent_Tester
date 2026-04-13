@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_134006",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          70,
+          454
+        ],
+        [
+          144,
+          471
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u5176\u4ed6\u5178\u8303\u6761\u76ee",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 72,
+      "temp_id": 73,
+      "size": "74*17",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u5176\u4ed6\u5178\u8303\u6761\u76ee[enabled,,]",
+      "view_str": "a5f6bdc6f83445f43a65ef78e6404a68",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "42",
+      "desc": "<button bound_box=70,454,144,471>\u5176\u4ed6\u5178\u8303\u6761\u76ee</button>"
+    }
+  },
+  "start_state": "4467121025713797bb973290d30217a2",
+  "stop_state": "4467121025713797bb973290d30217a2",
+  "event_str": "TouchEvent(state=4467121025713797bb973290d30217a2, view=a5f6bdc6f83445f43a65ef78e6404a68(PageActivity/TextView-\u5176\u4ed6\u5178\u8303\u6761\u76ee))"
+}

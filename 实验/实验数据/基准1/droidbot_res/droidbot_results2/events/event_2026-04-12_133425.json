@@ -1,0 +1,57 @@
+{
+  "tag": "2026-04-12_133425",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u663e\u793a\u6807\u7b7e\u9875",
+      "children": [
+        617
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          1136,
+          36
+        ],
+        [
+          1208,
+          132
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar_button_tabs",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 614,
+      "temp_id": 616,
+      "size": "72*96",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_toolbar_button_tabs[text]None[enabled,,]",
+      "view_str": "7a86d386d5050e340e23ec03d0d8f578",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_toolbar_button_tabs",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "284",
+      "desc": "<button text='\u663e\u793a\u6807\u7b7e\u9875' bound_box=1136,36,1208,132></button>"
+    }
+  },
+  "start_state": "4467121025713797bb973290d30217a2",
+  "stop_state": "4467121025713797bb973290d30217a2",
+  "event_str": "TouchEvent(state=4467121025713797bb973290d30217a2, view=7a86d386d5050e340e23ec03d0d8f578(PageActivity/FrameLayout-))"
+}

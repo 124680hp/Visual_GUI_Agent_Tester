@@ -1,0 +1,57 @@
+{
+  "tag": "2026-04-12_033603",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "250px-Buchenwald_Slave_Laborers_Liberation_%28cropped%29",
+      "children": [
+        377
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          1030,
+          606
+        ],
+        [
+          1221,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 375,
+      "temp_id": 376,
+      "size": "191*114",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "180f488acf646aae219a828a1516af54",
+      "content_free_signature": "[class]android.view.View[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "211",
+      "desc": "<button text='250px-Buchenwald_Slave_Laborers_Liberation_%28cropped%29' bound_box=1030,606,1221,720></button>"
+    }
+  },
+  "start_state": "1c57431c25065e4ad268727f94fcf2d3",
+  "stop_state": "2d324007a9104b483e106a33f6efb2da",
+  "event_str": "TouchEvent(state=1c57431c25065e4ad268727f94fcf2d3, view=180f488acf646aae219a828a1516af54(PageActivity/View-))"
+}

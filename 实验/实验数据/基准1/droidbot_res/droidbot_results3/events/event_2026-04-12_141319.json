@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_141319",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          58,
+          232
+        ],
+        [
+          235,
+          444
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "250px-South_park_sign.svg",
+      "class": "android.widget.Image",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 29,
+      "temp_id": 30,
+      "size": "177*212",
+      "signature": "[class]android.widget.Image[resource_id]None[text]250px-South_park_sign.svg[enabled,,]",
+      "view_str": "260c93583e0e3943bac8c13f4d1301cc",
+      "content_free_signature": "[class]android.widget.Image[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "3",
+      "desc": "<button bound_box=58,232,235,444>250px-South_park_sign.svg</button>"
+    }
+  },
+  "start_state": "c8df3ead785398b4f29da71704aec6c5",
+  "stop_state": "c8df3ead785398b4f29da71704aec6c5",
+  "event_str": "TouchEvent(state=c8df3ead785398b4f29da71704aec6c5, view=260c93583e0e3943bac8c13f4d1301cc(PageActivity/Image-250px-Sout))"
+}

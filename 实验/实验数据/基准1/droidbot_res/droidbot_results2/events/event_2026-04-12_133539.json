@@ -1,0 +1,58 @@
+{
+  "tag": "2026-04-12_133539",
+  "event": {
+    "event_type": "set_text",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": true,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": true,
+      "bounds": [
+        [
+          120,
+          56
+        ],
+        [
+          1098,
+          110
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/search_src_text",
+      "checked": false,
+      "text": "\u5728\u6761\u76ee\u5185\u67e5\u627e",
+      "class": "android.widget.AutoCompleteTextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 628,
+      "temp_id": 629,
+      "size": "978*54",
+      "signature": "[class]android.widget.AutoCompleteTextView[resource_id]org.wikipedia.alpha:id/search_src_text[text]\u5728\u6761\u76ee\u5185\u67e5\u627e[enabled,,]",
+      "view_str": "c73c91e7db9d84d5cc43e3572bb22402",
+      "content_free_signature": "[class]android.widget.AutoCompleteTextView[resource_id]org.wikipedia.alpha:id/search_src_text",
+      "allowed_actions": [
+        "touch",
+        "set_text",
+        "long_touch"
+      ],
+      "special_attrs": [],
+      "local_id": "288",
+      "desc": "<input bound_box=120,56,1098,110>\u5728\u6761\u76ee\u5185\u67e5\u627e</input>"
+    },
+    "text": "Hello World"
+  },
+  "start_state": "4467121025713797bb973290d30217a2",
+  "stop_state": "c93a84df48637bc54113f80a386c6c02",
+  "event_str": "SetTextEvent(state=4467121025713797bb973290d30217a2, view=c73c91e7db9d84d5cc43e3572bb22402(PageActivity/AutoCompleteTextView-\u5728\u6761\u76ee\u5185\u67e5\u627e), text=Hello World)"
+}

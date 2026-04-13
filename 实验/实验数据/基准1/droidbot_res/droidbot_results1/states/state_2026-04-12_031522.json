@@ -1,0 +1,1328 @@
+{
+  "tag": "2026-04-12_031522",
+  "state_str": "d17c5dd61a6b5d7e6eb6aff6a2c6c681",
+  "state_str_content_free": "fea23777a2b0b87cee3e0339995e7e39",
+  "foreground_activity": "org.wikipedia.alpha/org.wikipedia.page.PageActivity",
+  "activity_stack": [
+    "org.wikipedia.alpha/org.wikipedia.page.PageActivity",
+    "org.wikipedia.alpha/org.wikipedia.DefaultIcon"
+  ],
+  "background_services": [
+    "com.nemu.nlp/.LocationService",
+    "com.ss.android.article.news/com.ss.android.newmedia.message.window.AlarmManagerScheduleService",
+    "com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl",
+    "android.ext.services/.notification.Assistant",
+    "com.android.webview/org.chromium.android_webview.services.MetricsBridgeService",
+    "com.android.systemui/.keyguard.KeyguardService",
+    "com.android.systemui/.ImageWallpaper",
+    "io.github.ylimit.droidbotapp/.DroidBotIME",
+    "com.android.networkstack/com.android.server.NetworkStackService",
+    "org.wikipedia.alpha/org.chromium.content.app.SandboxedProcessService0",
+    "com.netease.nemu_vapi_android.nemu/com.netease.nemu_vapi_android.service.AppService",
+    "io.github.ylimit.droidbotapp/io.github.privacystreams.accessibility.PSAccessibilityService",
+    "com.android.systemui/.SystemUIService",
+    "android.ext.services/com.android.textclassifier.DefaultTextClassifierService",
+    "com.netease.nemu_vapi_android.nemu/com.netease.nemu_vapi_android.service.ApiService",
+    "com.android.systemui/.dump.SystemUIAuxiliaryDumpService",
+    "com.android.networkstack.tethering/.TetheringService",
+    "com.mumu.acc/.AccService",
+    "com.android.location.fused/.FusedLocationService",
+    "app.lawnchair/com.android.quickstep.TouchInteractionService",
+    "android.ext.services/.autofill.InlineSuggestionRenderServiceImpl"
+  ],
+  "width": 720,
+  "height": 1280,
+  "views": [
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        1,
+        31
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": -1,
+      "temp_id": 0,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "32c0490d197743a880f694e85c109b1b",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]None"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        2
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 1,
+      "size": "1280*720",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "4d3b6318115888092c0560b977f55c68",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        3
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 1,
+      "temp_id": 2,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "5d2f78d8aa91fdb9063f44b05be5dfce",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]None"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        4
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/action_bar_root",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 2,
+      "temp_id": 3,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/action_bar_root[text]None[enabled,,]",
+      "view_str": "b2e800404cf2b5b142892b7e58f46973",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/action_bar_root"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        5
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "android:id/content",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 3,
+      "temp_id": 4,
+      "size": "1280*720",
+      "signature": "[class]android.widget.FrameLayout[resource_id]android:id/content[text]None[enabled,,]",
+      "view_str": "d2a54489cb2f58059e16574138613272",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]android:id/content"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        6
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/navigation_drawer",
+      "checked": false,
+      "text": null,
+      "class": "androidx.drawerlayout.widget.DrawerLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 5,
+      "size": "1280*684",
+      "signature": "[class]androidx.drawerlayout.widget.DrawerLayout[resource_id]org.wikipedia.alpha:id/navigation_drawer[text]None[enabled,,]",
+      "view_str": "c097a56f2348e2d8296943261af1cc2e",
+      "content_free_signature": "[class]androidx.drawerlayout.widget.DrawerLayout[resource_id]org.wikipedia.alpha:id/navigation_drawer"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        7,
+        21
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/container_with_nav_trigger",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 5,
+      "temp_id": 6,
+      "size": "1280*684",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/container_with_nav_trigger[text]None[enabled,,]",
+      "view_str": "9f1df2ff9d5f92183daf89d27851982b",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/container_with_nav_trigger"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        8
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_fragment",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 7,
+      "size": "1280*684",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_fragment[text]None[enabled,,]",
+      "view_str": "6434b1c26dc7980408df943e07b07884",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_fragment"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        9
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_refresh_container",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 7,
+      "temp_id": 8,
+      "size": "1280*684",
+      "signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/page_refresh_container[text]None[enabled,,]",
+      "view_str": "3634424e785a72419e70f31716f304d5",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/page_refresh_container"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 4,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_contents_container",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 8,
+      "temp_id": 9,
+      "size": "1280*684",
+      "signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/page_contents_container[text]None[enabled,,]",
+      "view_str": "486d50090e7b04649ea122054ba3dd1a",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/page_contents_container"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          36
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_header_view",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 9,
+      "temp_id": 10,
+      "size": "1280*0",
+      "signature": "[class]android.widget.LinearLayout[resource_id]org.wikipedia.alpha:id/page_header_view[text]None[enabled,,]",
+      "view_str": "3cd938d7b7b82a57b14d01bd1b4ca694",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]org.wikipedia.alpha:id/page_header_view"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_web_view",
+      "checked": false,
+      "text": null,
+      "class": "android.webkit.WebView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": true,
+      "parent": 9,
+      "temp_id": 11,
+      "size": "1280*684",
+      "signature": "[class]android.webkit.WebView[resource_id]org.wikipedia.alpha:id/page_web_view[text]None[enabled,,]",
+      "view_str": "a00216af8cf34fbb5803d62f55653aef",
+      "content_free_signature": "[class]android.webkit.WebView[resource_id]org.wikipedia.alpha:id/page_web_view"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          612
+        ],
+        [
+          1280,
+          612
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/fragment_page_coordinator",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 9,
+      "temp_id": 12,
+      "size": "1280*0",
+      "signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/fragment_page_coordinator[text]None[enabled,,]",
+      "view_str": "173e864b5b316902a77644bc4c0ecd0a",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/fragment_page_coordinator"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        14,
+        20
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          612
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_actions_tab_container",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 9,
+      "temp_id": 13,
+      "size": "1280*108",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_actions_tab_container[text]None[enabled,,]",
+      "view_str": "b812ed26fb662250e4fb8d43265822df",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_actions_tab_container"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 5,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          612
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_actions_tab_layout",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 14,
+      "size": "1280*108",
+      "signature": "[class]android.widget.LinearLayout[resource_id]org.wikipedia.alpha:id/page_actions_tab_layout[text]None[enabled,,]",
+      "view_str": "b3977d8b31fb936e0bfe542f66d12bc4",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]org.wikipedia.alpha:id/page_actions_tab_layout"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": false,
+      "content_description": "\u4fdd\u5b58",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          612
+        ],
+        [
+          256,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_save",
+      "checked": false,
+      "text": "\u4fdd\u5b58",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 15,
+      "size": "256*108",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_save[text]\u4fdd\u5b58[,,]",
+      "view_str": "516b837ab8e9452a03f749b30bee2ce3",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_save",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "0",
+      "desc": "<button text='\u4fdd\u5b58' bound_box=0,612,256,720>\u4fdd\u5b58</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": false,
+      "content_description": "\u8bed\u8a00",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          256,
+          612
+        ],
+        [
+          512,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_language",
+      "checked": false,
+      "text": "\u8bed\u8a00",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 16,
+      "size": "256*108",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_language[text]\u8bed\u8a00[,,]",
+      "view_str": "4dda286e5f95325dcc026e7b762f817e",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_language",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "1",
+      "desc": "<button text='\u8bed\u8a00' bound_box=256,612,512,720>\u8bed\u8a00</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u5728\u6761\u76ee\u5185\u67e5\u627e",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          512,
+          612
+        ],
+        [
+          768,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_find_in_article",
+      "checked": false,
+      "text": "\u5728\u6761\u76ee\u5185\u67e5\u627e",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 17,
+      "size": "256*108",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_find_in_article[text]\u5728\u6761\u76ee\u5185\u67e5\u627e[enabled,,]",
+      "view_str": "d7028ebc9f7361244e10358463497718",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_find_in_article",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "2",
+      "desc": "<button text='\u5728\u6761\u76ee\u5185\u67e5\u627e' bound_box=512,612,768,720>\u5728\u6761\u76ee\u5185\u67e5\u627e</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": false,
+      "content_description": "\u4e3b\u9898",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          768,
+          612
+        ],
+        [
+          1024,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_theme",
+      "checked": false,
+      "text": "\u4e3b\u9898",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 18,
+      "size": "256*108",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_theme[text]\u4e3b\u9898[,,]",
+      "view_str": "edb069c62cd3a3f43e8e451e290630ad",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_theme",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "3",
+      "desc": "<button text='\u4e3b\u9898' bound_box=768,612,1024,720>\u4e3b\u9898</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": false,
+      "content_description": "\u76ee\u5f55",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1024,
+          612
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_contents",
+      "checked": false,
+      "text": "\u76ee\u5f55",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 19,
+      "size": "256*108",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_contents[text]\u76ee\u5f55[,,]",
+      "view_str": "c19c11fc0d23b34fe015500bf65909dc",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_contents",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "4",
+      "desc": "<button text='\u76ee\u5f55' bound_box=1024,612,1280,720>\u76ee\u5f55</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          612
+        ],
+        [
+          1280,
+          613
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 20,
+      "size": "1280*1",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "7bd4e8ba7acc460cbd67a1a9f1e32d0c",
+      "content_free_signature": "[class]android.view.View[resource_id]None"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        22,
+        30
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          132
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar_container",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 21,
+      "size": "1280*96",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_toolbar_container[text]None[enabled,,]",
+      "view_str": "c5f9d07ce9ac3c668a5b094b4aa5047d",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_toolbar_container"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        23,
+        24,
+        29
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          132
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 21,
+      "temp_id": 22,
+      "size": "1280*96",
+      "signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/page_toolbar[text]None[enabled,,]",
+      "view_str": "14dfdebef0231d09fc560fa5db531254",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]org.wikipedia.alpha:id/page_toolbar"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u8f6c\u5230\u4e0a\u4e00\u5c42\u7ea7",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          48
+        ],
+        [
+          84,
+          120
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageButton",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 23,
+      "size": "84*72",
+      "signature": "[class]android.widget.ImageButton[resource_id]None[text]None[enabled,,]",
+      "view_str": "1450560ee840c46bde04b4d086aef9d4",
+      "content_free_signature": "[class]android.widget.ImageButton[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "5",
+      "desc": "<button text='\u8f6c\u5230\u4e0a\u4e00\u5c42\u7ea7' bound_box=0,48,84,120></button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        25,
+        26,
+        28
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          84,
+          36
+        ],
+        [
+          1280,
+          132
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 24,
+      "size": "1196*96",
+      "signature": "[class]android.widget.LinearLayout[resource_id]None[text]None[enabled,,]",
+      "view_str": "b8724c2c0501881b047306b027f2452d",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]None"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          84,
+          57
+        ],
+        [
+          1130,
+          111
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar_button_search",
+      "checked": false,
+      "text": "\u641c\u7d22\u7ef4\u57fa\u767e\u79d1",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 25,
+      "size": "1046*54",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_toolbar_button_search[text]\u641c\u7d22\u7ef4\u57fa\u767e\u79d1[enabled,,]",
+      "view_str": "a66458f1bd59277341892eb21e5031db",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_toolbar_button_search",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "6",
+      "desc": "<button bound_box=84,57,1130,111>\u641c\u7d22\u7ef4\u57fa\u767e\u79d1</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u663e\u793a\u6807\u7b7e\u9875",
+      "children": [
+        27
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          1136,
+          36
+        ],
+        [
+          1208,
+          132
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar_button_tabs",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 26,
+      "size": "72*96",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_toolbar_button_tabs[text]None[enabled,,]",
+      "view_str": "7a86d386d5050e340e23ec03d0d8f578",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/page_toolbar_button_tabs",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "7",
+      "desc": "<button text='\u663e\u793a\u6807\u7b7e\u9875' bound_box=1136,36,1208,132></button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1156,
+          69
+        ],
+        [
+          1188,
+          99
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/tabsCountText",
+      "checked": false,
+      "text": "4",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 26,
+      "temp_id": 27,
+      "size": "32*30",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/tabsCountText[text]4[enabled,,]",
+      "view_str": "757fa6b730e61cd09b6d640b88195af2",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/tabsCountText",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "8",
+      "desc": "<button bound_box=1156,69,1188,99>4</button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u66f4\u591a\u9009\u9879",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1208,
+          48
+        ],
+        [
+          1280,
+          120
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_toolbar_button_show_overflow_menu",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 28,
+      "size": "72*72",
+      "signature": "[class]android.widget.ImageView[resource_id]org.wikipedia.alpha:id/page_toolbar_button_show_overflow_menu[text]None[enabled,,]",
+      "view_str": "9bc8c9f20e880fcbd43b7b48b7c5ddc0",
+      "content_free_signature": "[class]android.widget.ImageView[resource_id]org.wikipedia.alpha:id/page_toolbar_button_show_overflow_menu",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "9",
+      "desc": "<button text='\u66f4\u591a\u9009\u9879' bound_box=1208,48,1280,120></button>"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1280,
+          48
+        ],
+        [
+          1280,
+          120
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "androidx.appcompat.widget.LinearLayoutCompat",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 29,
+      "size": "0*72",
+      "signature": "[class]androidx.appcompat.widget.LinearLayoutCompat[resource_id]None[text]None[enabled,,]",
+      "view_str": "8101ff96f6f4c2dd20cdc20bc22da98c",
+      "content_free_signature": "[class]androidx.appcompat.widget.LinearLayoutCompat[resource_id]None"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          36
+        ],
+        [
+          1280,
+          42
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_progress_bar",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ProgressBar",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 21,
+      "temp_id": 30,
+      "size": "1280*6",
+      "signature": "[class]android.widget.ProgressBar[resource_id]org.wikipedia.alpha:id/page_progress_bar[text]None[enabled,,]",
+      "view_str": "bdabe564ced3e269a65317c05105d47c",
+      "content_free_signature": "[class]android.widget.ProgressBar[resource_id]org.wikipedia.alpha:id/page_progress_bar"
+    },
+    {
+      "package": "org.wikipedia.alpha",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1280,
+          36
+        ]
+      ],
+      "resource_id": "android:id/statusBarBackground",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 31,
+      "size": "1280*36",
+      "signature": "[class]android.view.View[resource_id]android:id/statusBarBackground[text]None[enabled,,]",
+      "view_str": "f78adc1ea0fbac89f98ae3eb12f9971f",
+      "content_free_signature": "[class]android.view.View[resource_id]android:id/statusBarBackground"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "tag": "2026-04-12_132618",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "250px-Yuri_Gagarin_%281961%29_-_Restoration_%28cropped%29",
+      "children": [
+        399
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          1075,
+          606
+        ],
+        [
+          1221,
+          720
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 397,
+      "temp_id": 398,
+      "size": "146*114",
+      "signature": "[class]android.view.View[resource_id]None[text]None[enabled,,]",
+      "view_str": "180f488acf646aae219a828a1516af54",
+      "content_free_signature": "[class]android.view.View[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "230",
+      "desc": "<button text='250px-Yuri_Gagarin_%281961%29_-_Restoration_%28cropped%29' bound_box=1075,606,1221,720></button>"
+    }
+  },
+  "start_state": "265b08baef355b55b3dde79e5d63a9e8",
+  "stop_state": "265b08baef355b55b3dde79e5d63a9e8",
+  "event_str": "TouchEvent(state=265b08baef355b55b3dde79e5d63a9e8, view=180f488acf646aae219a828a1516af54(PageActivity/View-))"
+}

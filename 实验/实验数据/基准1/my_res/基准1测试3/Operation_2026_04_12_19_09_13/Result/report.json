@@ -1,0 +1,788 @@
+{
+  "total_steps": 40,
+  "crashes": 0,
+  "activity_coverage": {
+    "total": 9,
+    "details": [
+      "org.wikipedia.DefaultIcon",
+      "org.wikipedia.talk.template.TalkTemplatesActivity",
+      "org.wikipedia.search.SearchActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "org.wikipedia.main.MainActivity",
+      "org.wikipedia.language.LangLinksActivity",
+      "org.wikipedia.page.tabs.TabActivity",
+      "org.wikipedia.page.edithistory.EditHistoryListActivity"
+    ]
+  },
+  "time_metrics": {
+    "total_time": 1840.99,
+    "average_step_time": 45.35,
+    "step_timings": [
+      50.55,
+      43.89,
+      37.92,
+      58.47,
+      36.74,
+      35.95,
+      45.07,
+      49.42,
+      40.52,
+      37.98,
+      63.6,
+      40.96,
+      62.74,
+      54.72,
+      39.98,
+      40.89,
+      40.16,
+      40.05,
+      37.12,
+      39.51,
+      40.13,
+      42.21,
+      33.3,
+      50.18,
+      54.85,
+      42.45,
+      40.88,
+      67.05,
+      38.35,
+      43.04,
+      47.35,
+      58.96,
+      48.18,
+      58.24,
+      58.61,
+      44.74,
+      38.99,
+      45.04,
+      46.49,
+      18.76
+    ]
+  },
+  "test_steps": [
+    {
+      "step": 0,
+      "action": [
+        "click.850.500"
+      ],
+      "previous_activity": "",
+      "activity": "org.wikipedia.DefaultIcon",
+      "page_fingerprint": "68c5a245",
+      "screenshot": "../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image0.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image0.png",
+      "operation_img": "../OperationImage/Operation0.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image0.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 50.55,
+      "timestamp": "2026-04-12T19:10:28.546569"
+    },
+    {
+      "step": 1,
+      "action": [
+        "click.250.650"
+      ],
+      "previous_activity": "org.wikipedia.DefaultIcon",
+      "activity": "org.wikipedia.DefaultIcon",
+      "page_fingerprint": "0f28343c",
+      "screenshot": "../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image1.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image1.png",
+      "operation_img": "../OperationImage/Operation1.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image1.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 43.89,
+      "timestamp": "2026-04-12T19:11:12.996130"
+    },
+    {
+      "step": 2,
+      "action": [
+        "click.250.500"
+      ],
+      "previous_activity": "org.wikipedia.DefaultIcon",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "78a40715",
+      "screenshot": "../ScreenShot/ScreenShot4.png,../ScreenShot/ScreenShot5.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image2.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image2.png",
+      "operation_img": "../OperationImage/Operation2.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image2.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 37.92,
+      "timestamp": "2026-04-12T19:11:51.501406"
+    },
+    {
+      "step": 3,
+      "action": [
+        "click.895.915"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "f364f3b2",
+      "screenshot": "../ScreenShot/ScreenShot6.png,../ScreenShot/ScreenShot7.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image3.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image3.png",
+      "operation_img": "../OperationImage/Operation3.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image3.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 58.47,
+      "timestamp": "2026-04-12T19:12:50.546676"
+    },
+    {
+      "step": 4,
+      "action": [
+        "click.1150.90"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": "org.wikipedia.page.tabs.TabActivity",
+      "page_fingerprint": "ed019193",
+      "screenshot": "../ScreenShot/ScreenShot8.png,../ScreenShot/ScreenShot9.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image4.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image4.png",
+      "operation_img": "../OperationImage/Operation4.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image4.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 36.74,
+      "timestamp": "2026-04-12T19:13:27.808277"
+    },
+    {
+      "step": 5,
+      "action": [
+        "click.41.105"
+      ],
+      "previous_activity": "org.wikipedia.page.tabs.TabActivity",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "5075c2d6",
+      "screenshot": "../ScreenShot/ScreenShot10.png,../ScreenShot/ScreenShot11.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image5.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image5.png",
+      "operation_img": "../OperationImage/Operation5.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image5.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 35.95,
+      "timestamp": "2026-04-12T19:14:04.256833"
+    },
+    {
+      "step": 6,
+      "action": [
+        "click.896.905"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "6910c34b",
+      "screenshot": "../ScreenShot/ScreenShot12.png,../ScreenShot/ScreenShot13.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image6.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image6.png",
+      "operation_img": "../OperationImage/Operation6.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image6.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 45.07,
+      "timestamp": "2026-04-12T19:14:49.921377"
+    },
+    {
+      "step": 7,
+      "action": [
+        "click.214.90"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": "org.wikipedia.search.SearchActivity",
+      "page_fingerprint": "6910c34b",
+      "screenshot": "../ScreenShot/ScreenShot14.png,../ScreenShot/ScreenShot15.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image7.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image7.png",
+      "operation_img": "../OperationImage/Operation7.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image7.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 49.42,
+      "timestamp": "2026-04-12T19:15:39.952963"
+    },
+    {
+      "step": 8,
+      "action": [
+        "text.Apple"
+      ],
+      "previous_activity": "org.wikipedia.search.SearchActivity",
+      "activity": "org.wikipedia.search.SearchActivity",
+      "page_fingerprint": "58fa4edb",
+      "screenshot": "../ScreenShot/ScreenShot16.png,../ScreenShot/ScreenShot17.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image8.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image8.png",
+      "operation_img": "../OperationImage/Operation8.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image8.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.52,
+      "timestamp": "2026-04-12T19:16:20.976200"
+    },
+    {
+      "step": 9,
+      "action": [
+        "click.22.370"
+      ],
+      "previous_activity": "org.wikipedia.search.SearchActivity",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "0f3258c3",
+      "screenshot": "../ScreenShot/ScreenShot18.png,../ScreenShot/ScreenShot19.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image9.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image9.png",
+      "operation_img": "../OperationImage/Operation9.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image9.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 37.98,
+      "timestamp": "2026-04-12T19:16:59.511454"
+    },
+    {
+      "step": 10,
+      "action": [
+        "click.383.665"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "f5657c51",
+      "screenshot": "../ScreenShot/ScreenShot20.png,../ScreenShot/ScreenShot21.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image10.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image10.png",
+      "operation_img": "../OperationImage/Operation10.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image10.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 63.6,
+      "timestamp": "2026-04-12T19:18:03.692973"
+    },
+    {
+      "step": 11,
+      "action": [
+        "click.1230.90"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "3ba09ac8",
+      "screenshot": "../ScreenShot/ScreenShot22.png,../ScreenShot/ScreenShot23.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image11.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image11.png",
+      "operation_img": "../OperationImage/Operation11.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image11.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.96,
+      "timestamp": "2026-04-12T19:18:45.173223"
+    },
+    {
+      "step": 12,
+      "action": [
+        "text.French"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "1b2ad606",
+      "screenshot": "../ScreenShot/ScreenShot24.png,../ScreenShot/ScreenShot25.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image12.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image12.png",
+      "operation_img": "../OperationImage/Operation12.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image12.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 62.74,
+      "timestamp": "2026-04-12T19:19:50.855674"
+    },
+    {
+      "step": 13,
+      "action": [
+        "click.1230.90"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "8a807977",
+      "screenshot": "../ScreenShot/ScreenShot26.png,../ScreenShot/ScreenShot27.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image13.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image13.png",
+      "operation_img": "../OperationImage/Operation13.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image13.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 54.72,
+      "timestamp": "2026-04-12T19:20:46.207154"
+    },
+    {
+      "step": 14,
+      "action": [
+        "swipe.640.500.640.200"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "ab812bc4",
+      "screenshot": "../ScreenShot/ScreenShot28.png,../ScreenShot/ScreenShot29.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image14.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image14.png",
+      "operation_img": "../OperationImage/Operation14.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image14.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 39.98,
+      "timestamp": "2026-04-12T19:21:26.705266"
+    },
+    {
+      "step": 15,
+      "action": [
+        "swipe.640.500.640.200"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "a31adda7",
+      "screenshot": "../ScreenShot/ScreenShot30.png,../ScreenShot/ScreenShot31.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image15.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image15.png",
+      "operation_img": "../OperationImage/Operation15.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image15.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.89,
+      "timestamp": "2026-04-12T19:22:08.114472"
+    },
+    {
+      "step": 16,
+      "action": [
+        "swipe.640.550.640.150"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "309ffe7f",
+      "screenshot": "../ScreenShot/ScreenShot32.png,../ScreenShot/ScreenShot33.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image16.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image16.png",
+      "operation_img": "../OperationImage/Operation16.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image16.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.16,
+      "timestamp": "2026-04-12T19:22:48.796984"
+    },
+    {
+      "step": 17,
+      "action": [
+        "swipe.640.650.640.100"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "c9999998",
+      "screenshot": "../ScreenShot/ScreenShot34.png,../ScreenShot/ScreenShot35.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image17.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image17.png",
+      "operation_img": "../OperationImage/Operation17.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image17.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.05,
+      "timestamp": "2026-04-12T19:23:29.372162"
+    },
+    {
+      "step": 18,
+      "action": [
+        "text.add"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "7018c783",
+      "screenshot": "../ScreenShot/ScreenShot36.png,../ScreenShot/ScreenShot37.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image18.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image18.png",
+      "operation_img": "../OperationImage/Operation18.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image18.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 37.12,
+      "timestamp": "2026-04-12T19:24:07.000305"
+    },
+    {
+      "step": 19,
+      "action": [
+        "click.1230.106"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "7cedeaf2",
+      "screenshot": "../ScreenShot/ScreenShot38.png,../ScreenShot/ScreenShot39.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image19.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image19.png",
+      "operation_img": "../OperationImage/Operation19.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image19.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 39.51,
+      "timestamp": "2026-04-12T19:24:47.041110"
+    },
+    {
+      "step": 20,
+      "action": [
+        "swipe.640.650.640.100"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "dc0ec72e",
+      "screenshot": "../ScreenShot/ScreenShot40.png,../ScreenShot/ScreenShot41.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image20.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image20.png",
+      "operation_img": "../OperationImage/Operation20.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image20.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.13,
+      "timestamp": "2026-04-12T19:25:27.698236"
+    },
+    {
+      "step": 21,
+      "action": [
+        "click.32.115"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.language.LangLinksActivity",
+      "page_fingerprint": "8d692d32",
+      "screenshot": "../ScreenShot/ScreenShot42.png,../ScreenShot/ScreenShot43.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image21.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image21.png",
+      "operation_img": "../OperationImage/Operation21.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image21.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 42.21,
+      "timestamp": "2026-04-12T19:26:10.445533"
+    },
+    {
+      "step": 22,
+      "action": [
+        "click.32.115"
+      ],
+      "previous_activity": "org.wikipedia.language.LangLinksActivity",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "dae92288",
+      "screenshot": "../ScreenShot/ScreenShot44.png,../ScreenShot/ScreenShot45.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image22.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image22.png",
+      "operation_img": "../OperationImage/Operation22.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image22.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 33.3,
+      "timestamp": "2026-04-12T19:26:44.244129"
+    },
+    {
+      "step": 23,
+      "action": [
+        "click.1230.90"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": null,
+      "page_fingerprint": "59a6dd49",
+      "screenshot": "../ScreenShot/ScreenShot46.png,../ScreenShot/ScreenShot47.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image23.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image23.png",
+      "operation_img": "../OperationImage/Operation23.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image23.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 50.18,
+      "timestamp": "2026-04-12T19:27:35.059872"
+    },
+    {
+      "step": 24,
+      "action": [
+        "click.1022.509"
+      ],
+      "previous_activity": null,
+      "activity": "org.wikipedia.main.MainActivity",
+      "page_fingerprint": "957239eb",
+      "screenshot": "../ScreenShot/ScreenShot48.png,../ScreenShot/ScreenShot49.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image24.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image24.png",
+      "operation_img": "../OperationImage/Operation24.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image24.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 54.85,
+      "timestamp": "2026-04-12T19:28:30.534442"
+    },
+    {
+      "step": 25,
+      "action": [
+        "click.891.900"
+      ],
+      "previous_activity": "org.wikipedia.main.MainActivity",
+      "activity": "org.wikipedia.main.MainActivity",
+      "page_fingerprint": "ebdd2e4d",
+      "screenshot": "../ScreenShot/ScreenShot50.png,../ScreenShot/ScreenShot51.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image25.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image25.png",
+      "operation_img": "../OperationImage/Operation25.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image25.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 42.45,
+      "timestamp": "2026-04-12T19:29:13.735475"
+    },
+    {
+      "step": 26,
+      "action": [
+        "click.1220.506"
+      ],
+      "previous_activity": "org.wikipedia.main.MainActivity",
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "f9e213bd",
+      "screenshot": "../ScreenShot/ScreenShot52.png,../ScreenShot/ScreenShot53.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image26.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image26.png",
+      "operation_img": "../OperationImage/Operation26.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image26.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 40.88,
+      "timestamp": "2026-04-12T19:29:55.331815"
+    },
+    {
+      "step": 27,
+      "action": [
+        "click.1230.90"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": null,
+      "page_fingerprint": "bf33fb98",
+      "screenshot": "../ScreenShot/ScreenShot54.png,../ScreenShot/ScreenShot55.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image27.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image27.png",
+      "operation_img": "../OperationImage/Operation27.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image27.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 67.05,
+      "timestamp": "2026-04-12T19:31:02.918669"
+    },
+    {
+      "step": 28,
+      "action": [
+        "click.1025.130.1268.210"
+      ],
+      "previous_activity": null,
+      "activity": null,
+      "page_fingerprint": "a2b200f4",
+      "screenshot": "../ScreenShot/ScreenShot56.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image28.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image28.png",
+      "operation_img": "None",
+      "refine_process": "../MIX_ProcessImage/annotated_image28.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 38.35,
+      "timestamp": "2026-04-12T19:31:41.816916"
+    },
+    {
+      "step": 29,
+      "action": [
+        "click.1028.207.1261.285"
+      ],
+      "previous_activity": null,
+      "activity": null,
+      "page_fingerprint": "a2b200f4",
+      "screenshot": "../ScreenShot/ScreenShot57.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image29.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image29.png",
+      "operation_img": "None",
+      "refine_process": "../MIX_ProcessImage/annotated_image29.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 43.04,
+      "timestamp": "2026-04-12T19:32:25.427413"
+    },
+    {
+      "step": 30,
+      "action": [
+        "click.1145.346"
+      ],
+      "previous_activity": null,
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "ae2f6093",
+      "screenshot": "../ScreenShot/ScreenShot58.png,../ScreenShot/ScreenShot59.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image30.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image30.png",
+      "operation_img": "../OperationImage/Operation30.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image30.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 47.35,
+      "timestamp": "2026-04-12T19:33:13.343223"
+    },
+    {
+      "step": 31,
+      "action": [
+        "click.1230.90"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": null,
+      "page_fingerprint": "9fb765d7",
+      "screenshot": "../ScreenShot/ScreenShot60.png,../ScreenShot/ScreenShot61.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image31.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image31.png",
+      "operation_img": "../OperationImage/Operation31.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image31.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 58.96,
+      "timestamp": "2026-04-12T19:34:12.854600"
+    },
+    {
+      "step": 32,
+      "action": [
+        "click.1145.330"
+      ],
+      "previous_activity": null,
+      "activity": "org.wikipedia.page.PageActivity",
+      "page_fingerprint": "94a9eb91",
+      "screenshot": "../ScreenShot/ScreenShot62.png,../ScreenShot/ScreenShot63.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image32.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image32.png",
+      "operation_img": "../OperationImage/Operation32.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image32.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 48.18,
+      "timestamp": "2026-04-12T19:35:01.631685"
+    },
+    {
+      "step": 33,
+      "action": [
+        "click.1230.90"
+      ],
+      "previous_activity": "org.wikipedia.page.PageActivity",
+      "activity": null,
+      "page_fingerprint": "1c397a04",
+      "screenshot": "../ScreenShot/ScreenShot64.png,../ScreenShot/ScreenShot65.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image33.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image33.png",
+      "operation_img": "../OperationImage/Operation33.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image33.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 58.24,
+      "timestamp": "2026-04-12T19:36:00.447608"
+    },
+    {
+      "step": 34,
+      "action": [
+        "click.1097.210"
+      ],
+      "previous_activity": null,
+      "activity": "org.wikipedia.page.edithistory.EditHistoryListActivity",
+      "page_fingerprint": "334fa2f0",
+      "screenshot": "../ScreenShot/ScreenShot66.png,../ScreenShot/ScreenShot67.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image34.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image34.png",
+      "operation_img": "../OperationImage/Operation34.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image34.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 58.61,
+      "timestamp": "2026-04-12T19:36:59.648581"
+    },
+    {
+      "step": 35,
+      "action": [
+        "click.150.820"
+      ],
+      "previous_activity": "org.wikipedia.page.edithistory.EditHistoryListActivity",
+      "activity": "org.wikipedia.page.edithistory.EditHistoryListActivity",
+      "page_fingerprint": "8633d3bf",
+      "screenshot": "../ScreenShot/ScreenShot68.png,../ScreenShot/ScreenShot69.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image35.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image35.png",
+      "operation_img": "../OperationImage/Operation35.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image35.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 44.74,
+      "timestamp": "2026-04-12T19:37:44.931669"
+    },
+    {
+      "step": 36,
+      "action": [
+        "click.151.580"
+      ],
+      "previous_activity": "org.wikipedia.page.edithistory.EditHistoryListActivity",
+      "activity": "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "page_fingerprint": "8633d3bf",
+      "screenshot": "../ScreenShot/ScreenShot70.png,../ScreenShot/ScreenShot71.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image36.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image36.png",
+      "operation_img": "../OperationImage/Operation36.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image36.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 38.99,
+      "timestamp": "2026-04-12T19:38:24.481105"
+    },
+    {
+      "step": 37,
+      "action": [
+        "click.639.918"
+      ],
+      "previous_activity": "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "activity": "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "page_fingerprint": "a8d4d829",
+      "screenshot": "../ScreenShot/ScreenShot72.png,../ScreenShot/ScreenShot73.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image37.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image37.png",
+      "operation_img": "../OperationImage/Operation37.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image37.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 45.04,
+      "timestamp": "2026-04-12T19:39:10.032974"
+    },
+    {
+      "step": 38,
+      "action": [
+        "click.639.918"
+      ],
+      "previous_activity": "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "activity": "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "page_fingerprint": "3996cdda",
+      "screenshot": "../ScreenShot/ScreenShot74.png,../ScreenShot/ScreenShot75.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image38.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image38.png",
+      "operation_img": "../OperationImage/Operation38.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image38.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 46.49,
+      "timestamp": "2026-04-12T19:39:57.079463"
+    },
+    {
+      "step": 39,
+      "action": [
+        "click.640.668"
+      ],
+      "previous_activity": "org.wikipedia.diff.ArticleEditDetailsActivity",
+      "activity": "org.wikipedia.talk.template.TalkTemplatesActivity",
+      "page_fingerprint": "3996cdda",
+      "screenshot": "../ScreenShot/ScreenShot76.png,../ScreenShot/ScreenShot77.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image39.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image39.png",
+      "operation_img": "../OperationImage/Operation39.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image39.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 18.76,
+      "timestamp": "2026-04-12T19:40:16.350436"
+    }
+  ],
+  "mermaid_flow": "flowchart TD\n    68c5a245 -- ['click.850.500'] --> 0f28343c\n    0f28343c -- ['click.250.650'] --> 78a40715\n    78a40715 -- ['click.250.500'] --> f364f3b2\n    f364f3b2 -- ['click.895.915'] --> ed019193\n    ed019193 -- ['click.1150.90'] --> 5075c2d6\n    5075c2d6 -- ['click.41.105'] --> 6910c34b\n    6910c34b -- ['click.214.90'] --> 58fa4edb\n    58fa4edb -- ['text.Apple'] --> 0f3258c3\n    0f3258c3 -- ['click.22.370'] --> f5657c51\n    f5657c51 -- ['click.383.665'] --> 3ba09ac8\n    3ba09ac8 -- ['click.1230.90'] --> 1b2ad606\n    1b2ad606 -- ['text.French'] --> 8a807977\n    8a807977 -- ['click.1230.90'] --> ab812bc4\n    ab812bc4 -- ['swipe.640.500.640.200'] --> a31adda7\n    a31adda7 -- ['swipe.640.500.640.200'] --> 309ffe7f\n    309ffe7f -- ['swipe.640.550.640.150'] --> c9999998\n    c9999998 -- ['swipe.640.650.640.100'] --> 7018c783\n    7018c783 -- ['text.add'] --> 7cedeaf2\n    7cedeaf2 -- ['click.1230.106'] --> dc0ec72e\n    dc0ec72e -- ['swipe.640.650.640.100'] --> 8d692d32\n    8d692d32 -- ['click.32.115'] --> dae92288\n    dae92288 -- ['click.32.115'] --> 59a6dd49\n    59a6dd49 -- ['click.1230.90'] --> 957239eb\n    957239eb -- ['click.1022.509'] --> ebdd2e4d\n    ebdd2e4d -- ['click.891.900'] --> f9e213bd\n    f9e213bd -- ['click.1220.506'] --> bf33fb98\n    bf33fb98 -- ['click.1230.90'] --> a2b200f4\n    a2b200f4 -- ['click.1028.207.1261.285'] --> ae2f6093\n    ae2f6093 -- ['click.1145.346'] --> 9fb765d7\n    9fb765d7 -- ['click.1230.90'] --> 94a9eb91\n    94a9eb91 -- ['click.1145.330'] --> 1c397a04\n    1c397a04 -- ['click.1230.90'] --> 334fa2f0\n    334fa2f0 -- ['click.1097.210'] --> 8633d3bf\n    8633d3bf -- ['click.151.580'] --> a8d4d829\n    a8d4d829 -- ['click.639.918'] --> 3996cdda",
+  "mermaid_nodes": "flowchart TD\n    68c5a245[org.wikipedia.DefaultIcon(7:09 | WIKIPEDIA | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | 20)(../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png)(1)]\n    0f28343c[org.wikipedia.DefaultIcon(7:10 | WIKIPEDIA | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | 20)(../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png)(1)]\n    78a40715[org.wikipedia.page.PageActivity(7:11 | WIKIPEDIA | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | 20)(../ScreenShot/ScreenShot4.png,../ScreenShot/ScreenShot5.png)(1)]\n    f364f3b2[org.wikipedia.page.PageActivity(7:11 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot6.png,../ScreenShot/ScreenShot7.png)(1)]\n    ed019193[org.wikipedia.page.tabs.TabActivity(7:12 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot8.png,../ScreenShot/ScreenShot9.png)(1)]\n    5075c2d6[org.wikipedia.page.PageActivity(7:13 | Henry Darger American a)(../ScreenShot/ScreenShot10.png,../ScreenShot/ScreenShot11.png)(1)]\n    6910c34b[org.wikipedia.page.PageActivity(7:14 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | \u5178\u8303\u6761\u76ee | \u65b0\u95fb\u52a8\u6001 | )(../ScreenShot/ScreenShot12.png,../ScreenShot/ScreenShot13.png)(2)]\n    58fa4edb[org.wikipedia.search.SearchActivity(7:15 | \u4e2d\u6587 (\u4e2d\u56fd\u5927\u9646) | \u6700\u8fd1\u641c\u7d22: | O[ )(../ScreenShot/ScreenShot16.png,../ScreenShot/ScreenShot17.png)(1)]\n    0f3258c3[org.wikipedia.page.PageActivity(7:16 | Apple | Apple | Apple I)(../ScreenShot/ScreenShot18.png,../ScreenShot/ScreenShot19.png)(1)]\n    f5657c51[org.wikipedia.language.LangLinksActivity(7:17 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Quickfacts Com)(../ScreenShot/ScreenShot20.png,../ScreenShot/ScreenShot21.png)(1)]\n    3ba09ac8[org.wikipedia.language.LangLinksActivity(7:18 | \u5176\u4ed6\u8bed\u8a00 | \u60a8\u7684\u7ef4\u57fa\u767e\u79d1\u8bed\u8a00 | \u4e2d\u6587 (\u4e2d)(../ScreenShot/ScreenShot22.png,../ScreenShot/ScreenShot23.png)(1)]\n    1b2ad606[org.wikipedia.language.LangLinksActivity(7:18 | \u60a8\u7684\u7ef4\u57fa\u767e\u79d1\u8bed\u8a00 | \u4e2d\u6587 (\u4e2d\u56fd\u5927\u9646) | )(../ScreenShot/ScreenShot24.png,../ScreenShot/ScreenShot25.png)(1)]\n    8a807977[org.wikipedia.language.LangLinksActivity(7:19 | \u6ca1\u6709\u7b26\u5408\u6761\u4ef6\u7684\u8bed\u8a00\u7248\u672c | Yosemite )(../ScreenShot/ScreenShot26.png,../ScreenShot/ScreenShot27.png)(1)]\n    ab812bc4[org.wikipedia.language.LangLinksActivity(7:20 | \u641c\u7d22 | \u60a8\u7684\u7ef4\u57fa\u767e\u79d1\u8bed\u8a00 | \u4e2d\u6587 (\u4e2d\u56fd\u5927)(../ScreenShot/ScreenShot28.png,../ScreenShot/ScreenShot29.png)(1)]\n    a31adda7[org.wikipedia.language.LangLinksActivity(7:21 | Apple Inc. | \u6240\u6709\u8bed\u8a00 | luo)(../ScreenShot/ScreenShot30.png,../ScreenShot/ScreenShot31.png)(1)]\n    309ffe7f[org.wikipedia.language.LangLinksActivity(7:22 | \u5fb7\u8bed | Apple | Espalol | )(../ScreenShot/ScreenShot32.png,../ScreenShot/ScreenShot33.png)(1)]\n    c9999998[org.wikipedia.language.LangLinksActivity(7:22 | < | \u6cd5\u8bed | Apple | Johagm)(../ScreenShot/ScreenShot34.png,../ScreenShot/ScreenShot35.png)(1)]\n    7018c783[org.wikipedia.language.LangLinksActivity(7:23 | Aragones | \u963f\u62c9\u8d21\u8bed | Apple)(../ScreenShot/ScreenShot36.png,../ScreenShot/ScreenShot37.png)(1)]\n    7cedeaf2[org.wikipedia.language.LangLinksActivity(7:24 | add | \u6ca1\u6709\u7b26\u5408\u6761\u4ef6\u7684\u8bed\u8a00\u7248\u672c | Yos)(../ScreenShot/ScreenShot38.png,../ScreenShot/ScreenShot39.png)(1)]\n    dc0ec72e[org.wikipedia.language.LangLinksActivity(7:24 | \u60a8\u7684\u7ef4\u57fa\u767e\u79d1\u8bed\u8a00 | \u4e2d\u6587 (\u4e2d\u56fd\u5927\u9646) | )(../ScreenShot/ScreenShot40.png,../ScreenShot/ScreenShot41.png)(1)]\n    8d692d32[org.wikipedia.language.LangLinksActivity(7:25 | \u5fb7\u8bed | Apple | Espanol | )(../ScreenShot/ScreenShot42.png,../ScreenShot/ScreenShot43.png)(1)]\n    dae92288[org.wikipedia.page.PageActivity(7:26 | \u5176\u4ed6\u8bed\u8a00 | Espanol | \u897f\u73ed\u7259\u8bed |)(../ScreenShot/ScreenShot44.png,../ScreenShot/ScreenShot45.png)(1)]\n    59a6dd49[None(7:26 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Quickfacts Com)(../ScreenShot/ScreenShot46.png,../ScreenShot/ScreenShot47.png)(1)]\n    957239eb[org.wikipedia.main.MainActivity(7:27 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | \u7f16\u8f91\u6761\u76ee | \u5206\u7c7b \u54c1 | )(../ScreenShot/ScreenShot48.png,../ScreenShot/ScreenShot49.png)(1)]\n    ebdd2e4d[org.wikipedia.main.MainActivity(7:28 | WIKIPEDIA | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | 20)(../ScreenShot/ScreenShot50.png,../ScreenShot/ScreenShot51.png)(1)]\n    f9e213bd[org.wikipedia.page.PageActivity(7:29 | WIKIPEDIA | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | 20)(../ScreenShot/ScreenShot52.png,../ScreenShot/ScreenShot53.png)(1)]\n    bf33fb98[None(7:29 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot54.png,../ScreenShot/ScreenShot55.png)(1)]\n    a2b200f4[None(7:31 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot56.png)(2)]\n    ae2f6093[org.wikipedia.page.PageActivity(7:32 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot58.png,../ScreenShot/ScreenShot59.png)(1)]\n    9fb765d7[None(7:33 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot60.png,../ScreenShot/ScreenShot61.png)(1)]\n    94a9eb91[org.wikipedia.page.PageActivity(7:34 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot62.png,../ScreenShot/ScreenShot63.png)(1)]\n    1c397a04[None(7:35 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot64.png,../ScreenShot/ScreenShot65.png)(1)]\n    334fa2f0[org.wikipedia.page.edithistory.EditHistoryListActivity(7:36 | \u641c\u7d22\u7ef4\u57fa\u767e\u79d1 | Henry Darger |)(../ScreenShot/ScreenShot66.png,../ScreenShot/ScreenShot67.png)(1)]\n    8633d3bf[org.wikipedia.page.edithistory.EditHistoryListActivity(7:37 | 1391 edits since 2004\u5e74 )(../ScreenShot/ScreenShot68.png,../ScreenShot/ScreenShot69.png)(2)]\n    a8d4d829[org.wikipedia.diff.ArticleEditDetailsActivity(7:38 | \u4ece: | +7\u5b57\u8282 | \u7b2c23-24\u884c | \u7afa)(../ScreenShot/ScreenShot72.png,../ScreenShot/ScreenShot73.png)(1)]\n    3996cdda[org.wikipedia.diff.ArticleEditDetailsActivity(7:39 | \u4ece: | +7\u5b57\u8282 | \u7b2c23-24\u884c | \u7afa)(../ScreenShot/ScreenShot74.png,../ScreenShot/ScreenShot75.png)(2)]"
+}

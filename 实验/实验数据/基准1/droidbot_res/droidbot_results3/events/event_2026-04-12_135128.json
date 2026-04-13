@@ -1,0 +1,11 @@
+{
+  "tag": "2026-04-12_135128",
+  "event": {
+    "event_type": "intent",
+    "log_lines": null,
+    "intent": "am start org.wikipedia.alpha/org.wikipedia.DefaultIcon"
+  },
+  "start_state": "fe1fe9e8c92c188912a4e2fcbefa6b33",
+  "stop_state": "bed2543c340fe929b6cf812799127736",
+  "event_str": "IntentEvent(intent='am start org.wikipedia.alpha/org.wikipedia.DefaultIcon')"
+}

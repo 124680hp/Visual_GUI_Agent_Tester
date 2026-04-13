@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_140132",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u5728\u6761\u76ee\u5185\u67e5\u627e",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          512,
+          612
+        ],
+        [
+          768,
+          720
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/page_find_in_article",
+      "checked": false,
+      "text": "\u5728\u6761\u76ee\u5185\u67e5\u627e",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 603,
+      "temp_id": 606,
+      "size": "256*108",
+      "signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_find_in_article[text]\u5728\u6761\u76ee\u5185\u67e5\u627e[enabled,,]",
+      "view_str": "d7028ebc9f7361244e10358463497718",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]org.wikipedia.alpha:id/page_find_in_article",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "278",
+      "desc": "<button text='\u5728\u6761\u76ee\u5185\u67e5\u627e' bound_box=512,612,768,720>\u5728\u6761\u76ee\u5185\u67e5\u627e</button>"
+    }
+  },
+  "start_state": "c8df3ead785398b4f29da71704aec6c5",
+  "stop_state": "c8df3ead785398b4f29da71704aec6c5",
+  "event_str": "TouchEvent(state=c8df3ead785398b4f29da71704aec6c5, view=d7028ebc9f7361244e10358463497718(PageActivity/TextView-\u5728\u6761\u76ee\u5185\u67e5\u627e))"
+}

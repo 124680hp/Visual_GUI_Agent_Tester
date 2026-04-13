@@ -1,0 +1,117 @@
+{
+  "total_steps": 5,
+  "crashes": 0,
+  "activity_coverage": {
+    "total": 1,
+    "details": [
+      "com.escodro.alkaa.MainActivity"
+    ]
+  },
+  "time_metrics": {
+    "total_time": 135.39,
+    "average_step_time": 26.22,
+    "step_timings": [
+      36.69,
+      23.37,
+      30.53,
+      26.67,
+      13.82
+    ]
+  },
+  "test_steps": [
+    {
+      "step": 0,
+      "action": [
+        "click.389.654"
+      ],
+      "previous_activity": "",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "45f12de2",
+      "screenshot": "../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image0.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image0.png",
+      "operation_img": "../OperationImage/Operation0.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image0.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 36.69,
+      "timestamp": "2026-04-13T13:04:49.965237"
+    },
+    {
+      "step": 1,
+      "action": [
+        "text.Test"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "f38b2ac1",
+      "screenshot": "../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image1.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image1.png",
+      "operation_img": "../OperationImage/Operation1.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image1.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 23.37,
+      "timestamp": "2026-04-13T13:05:13.875066"
+    },
+    {
+      "step": 2,
+      "action": [
+        "click.640.770"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "ce72dfa5",
+      "screenshot": "../ScreenShot/ScreenShot4.png,../ScreenShot/ScreenShot5.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image2.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image2.png",
+      "operation_img": "../OperationImage/Operation2.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image2.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 30.53,
+      "timestamp": "2026-04-13T13:05:44.977963"
+    },
+    {
+      "step": 3,
+      "action": [
+        "click.640.609",
+        "click.640.609"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "ce72dfa5",
+      "screenshot": "../ScreenShot/ScreenShot6.png,../ScreenShot/ScreenShot8.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image3.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image3.png",
+      "operation_img": "../OperationImage/Operation3.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image3.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 26.67,
+      "timestamp": "2026-04-13T13:06:12.156337"
+    },
+    {
+      "step": 4,
+      "action": [
+        "end",
+        "end"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "e54a8268",
+      "screenshot": "../ScreenShot/ScreenShot9.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image4.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image4.png",
+      "operation_img": "None",
+      "refine_process": "../MIX_ProcessImage/annotated_image4.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 13.82,
+      "timestamp": "2026-04-13T13:06:26.527293"
+    }
+  ],
+  "mermaid_flow": "flowchart TD\n    45f12de2 -- ['click.389.654'] --> f38b2ac1\n    f38b2ac1 -- ['text.Test'] --> ce72dfa5\n    ce72dfa5 -- ['click.640.609', 'click.640.609'] --> e54a8268",
+  "mermaid_nodes": "flowchart TD\n    45f12de2[com.escodro.alkaa.MainActivity(1:04 | Tasks | Tasks | Categor)(../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png)(1)]\n    f38b2ac1[com.escodro.alkaa.MainActivity(1:04 | Task | More | details |)(../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png)(1)]\n    ce72dfa5[com.escodro.alkaa.MainActivity(1:05 | More | details | No ala)(../ScreenShot/ScreenShot4.png,../ScreenShot/ScreenShot5.png)(2)]\n    e54a8268[com.escodro.alkaa.MainActivity(1:06 | Tasks | More | Select a)(../ScreenShot/ScreenShot9.png)(1)]"
+}

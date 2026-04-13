@@ -1,0 +1,2434 @@
+
+    <!DOCTYPE html>
+    <html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AI自动化测试报告</title>
+        <link href="https://cdn.bootcdn.net/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+        <style>
+            .card-header { cursor: pointer; }
+            .step-card { margin-bottom: 15px; }
+            .img-thumbnail { max-width: 300px; cursor: pointer; }
+            .modal-img { width: 100%; }
+            .timeline-stack { display: flex; height: 30px; background-color: #e9ecef; border-radius: 4px; overflow: hidden; }
+            .timeline-stack > div { height: 100%; transition: all 0.2s; }
+            .timeline-stack > div:hover { opacity: 0.8; }
+            .crash-badge { position: absolute; top: 5px; right: 5px; }
+            .activity-badge { margin-right: 5px; }
+            .action-tag { margin-right: 3px; }
+            .mermaid-container { background: #f8f9fa; padding: 20px; border-radius: 8px; overflow-x: auto; }
+        </style>
+    </head>
+    <body>
+        <div class="container py-4">
+            <h1 class="text-center mb-4">AI自动化测试报告</h1>
+            
+            <!-- 概览卡片 -->
+            <div class="row mb-4">
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>25</h1>
+                            <p class="text-muted">总步骤数</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-danger text-white">
+                        <div class="card-body">
+                            <h1>0</h1>
+                            <p>崩溃次数</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>1</h1>
+                            <p class="text-muted">覆盖活动</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>924.67s</h1>
+                            <p class="text-muted">总测试时间</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mermaid 流程图 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">测试流程 (状态转换图)</h5>
+                </div>
+                <div class="card-body mermaid-container">
+                    <pre class="mermaid" style="text-align: center;">
+flowchart TD
+    001a5950 -- ['click.389.654'] --> 220445a0
+    220445a0 -- ['text.Test Task for Edit'] --> 3a7d36dc
+    3a7d36dc -- ['click.206.433'] --> e4d790ec
+    e4d790ec -- ['click.640.609'] --> f53b3b6d
+    f53b3b6d -- ['click.390.420'] --> 432e2d79
+    432e2d79 -- ['click.795.518'] --> 8be14f44
+    8be14f44 -- ['click.460.659'] --> 018f98d8
+    018f98d8 -- ['click.1016.375'] --> d7a35ebe
+    d7a35ebe -- ['click.700.480'] --> 7b3ee13a
+    7b3ee13a -- ['text.Test Comment for verification'] --> 8805ab41
+    8805ab41 -- ['click.575.248'] --> 74caa795
+    74caa795 -- ['click.1230.120'] --> eaba9214
+    eaba9214 -- ['click.575.248'] --> 68839842
+    68839842 -- ['click.740.250'] --> fe2a6450
+    fe2a6450 -- ['click.760.240'] --> c5bc5b99
+    c5bc5b99 -- ['click.300.500'] --> 09b44b10
+    09b44b10 -- ['keyevent.BACK'] --> 8813e6f4
+    8813e6f4 -- ['click.738.250'] --> 4ccddb4b
+    4ccddb4b -- ['click.730.245'] --> 7d6852cf
+    7d6852cf -- ['click.780.245'] --> 6e1e9b2b
+    6e1e9b2b -- ['click.735.240'] --> 83bdb835
+    83bdb835 -- ['keyevent.BACK'] --> 6cf69dab
+                    </pre>
+                </div>
+            </div>
+            <!-- 页面节点可视化 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">页面节点详情（状态转换图对应）</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 001a5950
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot0.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 1,2
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 220445a0
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot4.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 3
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 3a7d36dc
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot6.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 4
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: e4d790ec
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot8.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 5
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: f53b3b6d
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot10.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 6
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 432e2d79
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot12.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 8be14f44
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot14.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 8
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 018f98d8
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot16.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 9
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: d7a35ebe
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot18.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 10,11
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 7b3ee13a
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot22.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 12
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 8805ab41
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot24.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 13
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 74caa795
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot26.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 14
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: eaba9214
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot28.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 15
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 68839842
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot30.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 16
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: fe2a6450
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot32.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 17
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: c5bc5b99
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot34.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 18
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 09b44b10
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot36.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 19
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 8813e6f4
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot38.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 20
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 4ccddb4b
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot40.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 21
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 7d6852cf
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot42.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 22
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 6e1e9b2b
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot44.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 23
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 83bdb835
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot46.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 24
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 6cf69dab
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.escodro.alkaa.MainActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot48.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 25
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+                    </div>
+                </div>
+            </div>
+            <!-- 时间分布可视化（水平堆叠条） -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">步骤时间分布 (悬停在色块上查看详情)</h5>
+                </div>
+                <div class="card-body">
+                    <div class="timeline-stack mb-2">
+                        <div style="width:4.92%; background-color:hsl(0, 70%, 60%);" title="步骤1: 45.52s (4.9%)"></div><div style="width:3.91%; background-color:hsl(37, 70%, 60%);" title="步骤2: 36.19s (3.9%)"></div><div style="width:2.93%; background-color:hsl(74, 70%, 60%);" title="步骤3: 27.09s (2.9%)"></div><div style="width:3.17%; background-color:hsl(111, 70%, 60%);" title="步骤4: 29.31s (3.2%)"></div><div style="width:3.36%; background-color:hsl(148, 70%, 60%);" title="步骤5: 31.08s (3.4%)"></div><div style="width:3.39%; background-color:hsl(185, 70%, 60%);" title="步骤6: 31.35s (3.4%)"></div><div style="width:2.71%; background-color:hsl(222, 70%, 60%);" title="步骤7: 25.06s (2.7%)"></div><div style="width:3.47%; background-color:hsl(259, 70%, 60%);" title="步骤8: 32.04s (3.5%)"></div><div style="width:4.68%; background-color:hsl(296, 70%, 60%);" title="步骤9: 43.32s (4.7%)"></div><div style="width:4.19%; background-color:hsl(333, 70%, 60%);" title="步骤10: 38.71s (4.2%)"></div><div style="width:8.17%; background-color:hsl(10, 70%, 60%);" title="步骤11: 75.53s (8.2%)"></div><div style="width:3.50%; background-color:hsl(47, 70%, 60%);" title="步骤12: 32.33s (3.5%)"></div><div style="width:4.37%; background-color:hsl(84, 70%, 60%);" title="步骤13: 40.43s (4.4%)"></div><div style="width:7.40%; background-color:hsl(121, 70%, 60%);" title="步骤14: 68.44s (7.4%)"></div><div style="width:3.17%; background-color:hsl(158, 70%, 60%);" title="步骤15: 29.27s (3.2%)"></div><div style="width:3.28%; background-color:hsl(195, 70%, 60%);" title="步骤16: 30.30s (3.3%)"></div><div style="width:3.44%; background-color:hsl(232, 70%, 60%);" title="步骤17: 31.77s (3.4%)"></div><div style="width:3.77%; background-color:hsl(269, 70%, 60%);" title="步骤18: 34.86s (3.8%)"></div><div style="width:3.08%; background-color:hsl(306, 70%, 60%);" title="步骤19: 28.47s (3.1%)"></div><div style="width:3.31%; background-color:hsl(343, 70%, 60%);" title="步骤20: 30.63s (3.3%)"></div><div style="width:3.26%; background-color:hsl(20, 70%, 60%);" title="步骤21: 30.14s (3.3%)"></div><div style="width:3.55%; background-color:hsl(57, 70%, 60%);" title="步骤22: 32.84s (3.6%)"></div><div style="width:4.75%; background-color:hsl(94, 70%, 60%);" title="步骤23: 43.94s (4.8%)"></div><div style="width:3.01%; background-color:hsl(131, 70%, 60%);" title="步骤24: 27.86s (3.0%)"></div><div style="width:3.58%; background-color:hsl(168, 70%, 60%);" title="步骤25: 33.09s (3.6%)"></div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <small>0s</small>
+                        <small>924.67s</small>
+                    </div>
+                    <p class="mt-2">平均步骤时间: <strong>36.38s</strong></p>
+                </div>
+            </div>
+            
+            <!-- 活动覆盖 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">覆盖的Activity (1)</h5>
+                </div>
+                <div class="card-body">
+                    <span class="badge bg-primary activity-badge">com.escodro.alkaa.MainActivity</span>
+                </div>
+            </div>
+            
+            <!-- 测试步骤详情 -->
+            <h3 class="mb-3">测试步骤详情</h3>
+            <div class="accordion" id="stepsAccordion">
+                
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step0">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 1</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>45.52s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 001a5950</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step0" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.302.895</li>
+                                <li>时间戳: 2026-04-13T13:54:54.281360</li>
+                                <li>前一Activity: 无</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot0.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot1.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step1">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 2</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>36.19s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 001a5950</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step1" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.389.654</li>
+                                <li>时间戳: 2026-04-13T13:55:30.994987</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot2.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot3.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step2">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 3</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>27.09s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">text</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 220445a0</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step2" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: text.Test Task for Edit</li>
+                                <li>时间戳: 2026-04-13T13:55:58.606765</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot4.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot5.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step3">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 4</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>29.31s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 3a7d36dc</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step3" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.206.433</li>
+                                <li>时间戳: 2026-04-13T13:56:28.479605</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot6.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot7.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step4">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 5</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>31.08s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: e4d790ec</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step4" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.640.609</li>
+                                <li>时间戳: 2026-04-13T13:57:00.075224</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot8.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot9.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step5">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 6</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>31.35s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: f53b3b6d</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step5" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.390.420</li>
+                                <li>时间戳: 2026-04-13T13:57:31.984719</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot10.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot11.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step6">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 7</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>25.06s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 432e2d79</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step6" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.795.518</li>
+                                <li>时间戳: 2026-04-13T13:57:57.599832</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot12.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot13.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step7">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 8</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>32.04s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 8be14f44</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step7" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.460.659</li>
+                                <li>时间戳: 2026-04-13T13:58:30.167446</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot14.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot15.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step8">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 9</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>43.32s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 018f98d8</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step8" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.1016.375</li>
+                                <li>时间戳: 2026-04-13T13:59:14.016976</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot16.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot17.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step9">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 10</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>38.71s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d7a35ebe</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step9" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.565.635</li>
+                                <li>时间戳: 2026-04-13T13:59:53.291352</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot18.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot19.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step10">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 11</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>75.53s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d7a35ebe</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step10" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.700.480</li>
+                                <li>时间戳: 2026-04-13T14:01:09.349649</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot20.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot21.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step11">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 12</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>32.33s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">text</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 7b3ee13a</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step11" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: text.Test Comment for verification</li>
+                                <li>时间戳: 2026-04-13T14:01:42.214531</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot22.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot23.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step12">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 13</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>40.43s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 8805ab41</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step12" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.575.248</li>
+                                <li>时间戳: 2026-04-13T14:02:23.192188</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot24.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot25.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step13">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 14</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>68.44s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 74caa795</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step13" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.1230.120</li>
+                                <li>时间戳: 2026-04-13T14:03:32.167367</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot26.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot27.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step14">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 15</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>29.27s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: eaba9214</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step14" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.575.248</li>
+                                <li>时间戳: 2026-04-13T14:04:01.943393</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot28.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot29.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step15">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 16</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>30.30s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 68839842</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step15" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.740.250</li>
+                                <li>时间戳: 2026-04-13T14:04:32.780314</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot30.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot31.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step16">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 17</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>31.77s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: fe2a6450</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step16" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.760.240</li>
+                                <li>时间戳: 2026-04-13T14:05:05.104383</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot32.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot33.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step17">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 18</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>34.86s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: c5bc5b99</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step17" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.300.500</li>
+                                <li>时间戳: 2026-04-13T14:05:40.527276</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot34.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot35.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step18">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 19</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>28.47s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">keyevent</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 09b44b10</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step18" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: keyevent.BACK</li>
+                                <li>时间戳: 2026-04-13T14:06:09.556086</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot36.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot37.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step19">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 20</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>30.63s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 8813e6f4</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step19" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.738.250</li>
+                                <li>时间戳: 2026-04-13T14:06:40.730810</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot38.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot39.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step20">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 21</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>30.14s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 4ccddb4b</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step20" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.730.245</li>
+                                <li>时间戳: 2026-04-13T14:07:11.419578</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot40.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot41.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step21">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 22</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>32.84s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 7d6852cf</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step21" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.780.245</li>
+                                <li>时间戳: 2026-04-13T14:07:44.805839</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot42.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot43.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image21.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image21.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image21.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation21.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step22">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 23</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>43.94s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 6e1e9b2b</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step22" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.735.240</li>
+                                <li>时间戳: 2026-04-13T14:08:29.285671</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot44.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot45.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image22.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image22.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image22.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation22.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step23">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 24</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>27.86s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">keyevent</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 83bdb835</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step23" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: keyevent.BACK</li>
+                                <li>时间戳: 2026-04-13T14:08:57.698847</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot46.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot47.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image23.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image23.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image23.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation23.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step24">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 25</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>33.09s</span>
+                        <span class="text-truncate me-auto">MainActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 6cf69dab</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step24" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.escodro.alkaa.MainActivity</li>
+                                <li>操作: click.730.240</li>
+                                <li>时间戳: 2026-04-13T14:09:31.300067</li>
+                                <li>前一Activity: com.escodro.alkaa.MainActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot48.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot49.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image24.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image24.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image24.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation24.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+        
+        <!-- 图片模态框 -->
+        <div class="modal fade" id="imageModal" tabindex="-1">
+            <div class="modal-dialog modal-xl">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">图片预览</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img id="modalImage" class="modal-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+        <script>
+            // 初始化Mermaid
+            mermaid.initialize({ startOnLoad: true, theme: 'default' });
+            
+            // 图片模态框功能
+            function showModal(src) {
+                document.getElementById('modalImage').src = src;
+                new bootstrap.Modal(document.getElementById('imageModal')).show();
+            }
+            
+            // 为所有缩略图绑定点击事件（通过onclick属性已处理，此处保留兼容）
+            document.querySelectorAll('.img-thumbnail').forEach(img => {
+                if (!img.hasAttribute('onclick')) {
+                    img.addEventListener('click', () => showModal(img.src));
+                }
+            });
+        </script>
+    </body>
+    </html>
+    

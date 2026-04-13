@@ -1,0 +1,2085 @@
+
+    <!DOCTYPE html>
+    <html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AI自动化测试报告</title>
+        <link href="https://cdn.bootcdn.net/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+        <style>
+            .card-header { cursor: pointer; }
+            .step-card { margin-bottom: 15px; }
+            .img-thumbnail { max-width: 300px; cursor: pointer; }
+            .modal-img { width: 100%; }
+            .timeline-stack { display: flex; height: 30px; background-color: #e9ecef; border-radius: 4px; overflow: hidden; }
+            .timeline-stack > div { height: 100%; transition: all 0.2s; }
+            .timeline-stack > div:hover { opacity: 0.8; }
+            .crash-badge { position: absolute; top: 5px; right: 5px; }
+            .activity-badge { margin-right: 5px; }
+            .action-tag { margin-right: 3px; }
+            .mermaid-container { background: #f8f9fa; padding: 20px; border-radius: 8px; overflow-x: auto; }
+        </style>
+    </head>
+    <body>
+        <div class="container py-4">
+            <h1 class="text-center mb-4">AI自动化测试报告</h1>
+            
+            <!-- 概览卡片 -->
+            <div class="row mb-4">
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>21</h1>
+                            <p class="text-muted">总步骤数</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-danger text-white">
+                        <div class="card-body">
+                            <h1>0</h1>
+                            <p>崩溃次数</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>6</h1>
+                            <p class="text-muted">覆盖活动</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>808.81s</h1>
+                            <p class="text-muted">总测试时间</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mermaid 流程图 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">测试流程 (状态转换图)</h5>
+                </div>
+                <div class="card-body mermaid-container">
+                    <pre class="mermaid" style="text-align: center;">
+flowchart TD
+    319147e1 -- ['click.892.659'] --> c1325522
+    c1325522 -- ['click.892.888'] --> 97179c10
+    97179c10 -- ['click.640.493'] --> d65bd1c9
+    d65bd1c9 -- ['click.636.703'] --> 1af17da0
+    1af17da0 -- ['click.32.105'] --> da694bbf
+    da694bbf -- ['click.640.780'] --> 1e7d67c6
+    1e7d67c6 -- ['click.1243.87'] --> e5059050
+    e5059050 -- ['click.400.400'] --> b0f3e4d6
+    b0f3e4d6 -- ['click.1143.660'] --> 3e49cbb8
+    3e49cbb8 -- ['click.281.610'] --> 84866cf8
+    84866cf8 -- ['click.114.370'] --> 630da82c
+    630da82c -- ['click.1245.108'] --> 06de1489
+    06de1489 -- ['click.1082.336'] --> 016c6519
+    016c6519 -- ['click.43.105'] --> 5f8639eb
+    5f8639eb -- ['click.116.359'] --> ac49635a
+    ac49635a -- ['click.43.85'] --> f510471d
+    f510471d -- ['click.200.260'] --> b0d9686c
+    b0d9686c -- ['click.150.400'] --> 0877d213
+    0877d213 -- ['click.1238.114'] --> 04acf795
+                    </pre>
+                </div>
+            </div>
+            <!-- 页面节点可视化 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">页面节点详情（状态转换图对应）</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 319147e1
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.DefaultIcon
+                        </p>
+                        <img src="../ScreenShot/ScreenShot0.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 1
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: c1325522
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.DefaultIcon
+                        </p>
+                        <img src="../ScreenShot/ScreenShot2.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 2
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 97179c10
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.createaccount.CreateAccountActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot4.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 3
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: d65bd1c9
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.createaccount.CreateAccountActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot6.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 4,5
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 1af17da0
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.DefaultIcon
+                        </p>
+                        <img src="../ScreenShot/ScreenShot10.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 6
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: da694bbf
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.DefaultIcon
+                        </p>
+                        <img src="../ScreenShot/ScreenShot12.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 1e7d67c6
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            None
+                        </p>
+                        <img src="../ScreenShot/ScreenShot14.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 8
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: e5059050
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.DefaultIcon
+                        </p>
+                        <img src="../ScreenShot/ScreenShot16.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 9
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: b0f3e4d6
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.DefaultIcon
+                        </p>
+                        <img src="../ScreenShot/ScreenShot18.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 10
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 3e49cbb8
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.settings.SettingsActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot20.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 11
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 84866cf8
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.feed.configure.ConfigureActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot22.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 12
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 630da82c
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            None
+                        </p>
+                        <img src="../ScreenShot/ScreenShot24.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 13
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 06de1489
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.feed.configure.ConfigureActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot26.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 14
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 016c6519
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.settings.SettingsActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot28.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 15
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 5f8639eb
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.feed.configure.ConfigureActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot30.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 16
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: ac49635a
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.settings.SettingsActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot32.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 17
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: f510471d
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.settings.languages.WikipediaLanguagesActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot34.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 18
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: b0d9686c
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.language.addlanguages.AddLanguagesListActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot36.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 19
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 0877d213
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.language.addlanguages.AddLanguagesListActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot38.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 20
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 04acf795
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            org.wikipedia.language.addlanguages.AddLanguagesListActivity
+                        </p>
+                        <img src="../ScreenShot/ScreenShot40.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 21
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+                    </div>
+                </div>
+            </div>
+            <!-- 时间分布可视化（水平堆叠条） -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">步骤时间分布 (悬停在色块上查看详情)</h5>
+                </div>
+                <div class="card-body">
+                    <div class="timeline-stack mb-2">
+                        <div style="width:5.77%; background-color:hsl(0, 70%, 60%);" title="步骤1: 46.69s (5.8%)"></div><div style="width:5.10%; background-color:hsl(37, 70%, 60%);" title="步骤2: 41.28s (5.1%)"></div><div style="width:5.44%; background-color:hsl(74, 70%, 60%);" title="步骤3: 43.97s (5.4%)"></div><div style="width:4.55%; background-color:hsl(111, 70%, 60%);" title="步骤4: 36.77s (4.5%)"></div><div style="width:4.88%; background-color:hsl(148, 70%, 60%);" title="步骤5: 39.44s (4.9%)"></div><div style="width:5.88%; background-color:hsl(185, 70%, 60%);" title="步骤6: 47.56s (5.9%)"></div><div style="width:5.11%; background-color:hsl(222, 70%, 60%);" title="步骤7: 41.33s (5.1%)"></div><div style="width:4.25%; background-color:hsl(259, 70%, 60%);" title="步骤8: 34.34s (4.2%)"></div><div style="width:4.67%; background-color:hsl(296, 70%, 60%);" title="步骤9: 37.80s (4.7%)"></div><div style="width:5.15%; background-color:hsl(333, 70%, 60%);" title="步骤10: 41.65s (5.1%)"></div><div style="width:4.93%; background-color:hsl(10, 70%, 60%);" title="步骤11: 39.91s (4.9%)"></div><div style="width:5.06%; background-color:hsl(47, 70%, 60%);" title="步骤12: 40.92s (5.1%)"></div><div style="width:4.71%; background-color:hsl(84, 70%, 60%);" title="步骤13: 38.09s (4.7%)"></div><div style="width:5.18%; background-color:hsl(121, 70%, 60%);" title="步骤14: 41.92s (5.2%)"></div><div style="width:4.52%; background-color:hsl(158, 70%, 60%);" title="步骤15: 36.57s (4.5%)"></div><div style="width:3.66%; background-color:hsl(195, 70%, 60%);" title="步骤16: 29.60s (3.7%)"></div><div style="width:4.47%; background-color:hsl(232, 70%, 60%);" title="步骤17: 36.15s (4.5%)"></div><div style="width:4.83%; background-color:hsl(269, 70%, 60%);" title="步骤18: 39.07s (4.8%)"></div><div style="width:3.43%; background-color:hsl(306, 70%, 60%);" title="步骤19: 27.78s (3.4%)"></div><div style="width:4.84%; background-color:hsl(343, 70%, 60%);" title="步骤20: 39.14s (4.8%)"></div><div style="width:1.96%; background-color:hsl(20, 70%, 60%);" title="步骤21: 15.87s (2.0%)"></div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <small>0s</small>
+                        <small>808.81s</small>
+                    </div>
+                    <p class="mt-2">平均步骤时间: <strong>37.90s</strong></p>
+                </div>
+            </div>
+            
+            <!-- 活动覆盖 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">覆盖的Activity (6)</h5>
+                </div>
+                <div class="card-body">
+                    <span class="badge bg-primary activity-badge">org.wikipedia.feed.configure.ConfigureActivity</span><span class="badge bg-primary activity-badge">org.wikipedia.createaccount.CreateAccountActivity</span><span class="badge bg-primary activity-badge">org.wikipedia.language.addlanguages.AddLanguagesListActivity</span><span class="badge bg-primary activity-badge">org.wikipedia.settings.SettingsActivity</span><span class="badge bg-primary activity-badge">org.wikipedia.DefaultIcon</span><span class="badge bg-primary activity-badge">org.wikipedia.settings.languages.WikipediaLanguagesActivity</span>
+                </div>
+            </div>
+            
+            <!-- 测试步骤详情 -->
+            <h3 class="mb-3">测试步骤详情</h3>
+            <div class="accordion" id="stepsAccordion">
+                
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step0">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 1</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>46.69s</span>
+                        <span class="text-truncate me-auto">DefaultIcon</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 319147e1</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step0" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.DefaultIcon</li>
+                                <li>操作: click.892.659</li>
+                                <li>时间戳: 2026-04-12T18:24:54.468020</li>
+                                <li>前一Activity: 无</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot0.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot1.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step1">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 2</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>41.28s</span>
+                        <span class="text-truncate me-auto">DefaultIcon</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: c1325522</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step1" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.DefaultIcon</li>
+                                <li>操作: click.892.888</li>
+                                <li>时间戳: 2026-04-12T18:25:36.298879</li>
+                                <li>前一Activity: org.wikipedia.DefaultIcon</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot2.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot3.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step2">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 3</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>43.97s</span>
+                        <span class="text-truncate me-auto">CreateAccountActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 97179c10</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step2" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.createaccount.CreateAccountActivity</li>
+                                <li>操作: click.640.493</li>
+                                <li>时间戳: 2026-04-12T18:26:20.813209</li>
+                                <li>前一Activity: org.wikipedia.DefaultIcon</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot4.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot5.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step3">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 4</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>36.77s</span>
+                        <span class="text-truncate me-auto">CreateAccountActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d65bd1c9</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step3" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.createaccount.CreateAccountActivity</li>
+                                <li>操作: click.640.970</li>
+                                <li>时间戳: 2026-04-12T18:26:58.083421</li>
+                                <li>前一Activity: org.wikipedia.createaccount.CreateAccountActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot6.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot7.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step4">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 5</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>39.44s</span>
+                        <span class="text-truncate me-auto">CreateAccountActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d65bd1c9</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step4" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.createaccount.CreateAccountActivity</li>
+                                <li>操作: click.636.703</li>
+                                <li>时间戳: 2026-04-12T18:27:38.072632</li>
+                                <li>前一Activity: org.wikipedia.createaccount.CreateAccountActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot8.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot9.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step5">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 6</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>47.56s</span>
+                        <span class="text-truncate me-auto">DefaultIcon</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 1af17da0</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step5" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.DefaultIcon</li>
+                                <li>操作: click.32.105</li>
+                                <li>时间戳: 2026-04-12T18:28:26.153304</li>
+                                <li>前一Activity: org.wikipedia.createaccount.CreateAccountActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot10.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot11.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step6">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 7</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>41.33s</span>
+                        <span class="text-truncate me-auto">DefaultIcon</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: da694bbf</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step6" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.DefaultIcon</li>
+                                <li>操作: click.640.780</li>
+                                <li>时间戳: 2026-04-12T18:29:08.024693</li>
+                                <li>前一Activity: org.wikipedia.DefaultIcon</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot12.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot13.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step7">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 8</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>34.34s</span>
+                        <span class="text-truncate me-auto">无</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 1e7d67c6</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step7" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: None</li>
+                                <li>操作: click.1243.87</li>
+                                <li>时间戳: 2026-04-12T18:29:42.906902</li>
+                                <li>前一Activity: org.wikipedia.DefaultIcon</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot14.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot15.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step8">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 9</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>37.80s</span>
+                        <span class="text-truncate me-auto">DefaultIcon</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: e5059050</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step8" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.DefaultIcon</li>
+                                <li>操作: click.400.400</li>
+                                <li>时间戳: 2026-04-12T18:30:21.239123</li>
+                                <li>前一Activity: 无</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot16.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot17.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step9">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 10</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>41.65s</span>
+                        <span class="text-truncate me-auto">DefaultIcon</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: b0f3e4d6</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step9" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.DefaultIcon</li>
+                                <li>操作: click.1143.660</li>
+                                <li>时间戳: 2026-04-12T18:31:03.406755</li>
+                                <li>前一Activity: org.wikipedia.DefaultIcon</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot18.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot19.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step10">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 11</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>39.91s</span>
+                        <span class="text-truncate me-auto">SettingsActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 3e49cbb8</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step10" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.settings.SettingsActivity</li>
+                                <li>操作: click.281.610</li>
+                                <li>时间戳: 2026-04-12T18:31:43.872619</li>
+                                <li>前一Activity: org.wikipedia.DefaultIcon</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot20.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot21.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step11">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 12</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>40.92s</span>
+                        <span class="text-truncate me-auto">ConfigureActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 84866cf8</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step11" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.feed.configure.ConfigureActivity</li>
+                                <li>操作: click.114.370</li>
+                                <li>时间戳: 2026-04-12T18:32:25.332309</li>
+                                <li>前一Activity: org.wikipedia.settings.SettingsActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot22.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot23.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step12">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 13</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>38.09s</span>
+                        <span class="text-truncate me-auto">无</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 630da82c</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step12" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: None</li>
+                                <li>操作: click.1245.108</li>
+                                <li>时间戳: 2026-04-12T18:33:03.974148</li>
+                                <li>前一Activity: org.wikipedia.feed.configure.ConfigureActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot24.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot25.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step13">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 14</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>41.92s</span>
+                        <span class="text-truncate me-auto">ConfigureActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 06de1489</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step13" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.feed.configure.ConfigureActivity</li>
+                                <li>操作: click.1082.336</li>
+                                <li>时间戳: 2026-04-12T18:33:46.446288</li>
+                                <li>前一Activity: 无</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot26.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot27.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step14">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 15</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>36.57s</span>
+                        <span class="text-truncate me-auto">SettingsActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 016c6519</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step14" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.settings.SettingsActivity</li>
+                                <li>操作: click.43.105</li>
+                                <li>时间戳: 2026-04-12T18:34:23.565622</li>
+                                <li>前一Activity: org.wikipedia.feed.configure.ConfigureActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot28.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot29.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation14.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step15">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 16</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>29.60s</span>
+                        <span class="text-truncate me-auto">ConfigureActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 5f8639eb</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step15" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.feed.configure.ConfigureActivity</li>
+                                <li>操作: click.116.359</li>
+                                <li>时间戳: 2026-04-12T18:34:53.707465</li>
+                                <li>前一Activity: org.wikipedia.settings.SettingsActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot30.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot31.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation15.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step16">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 17</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>36.15s</span>
+                        <span class="text-truncate me-auto">SettingsActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: ac49635a</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step16" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.settings.SettingsActivity</li>
+                                <li>操作: click.43.85</li>
+                                <li>时间戳: 2026-04-12T18:35:30.386833</li>
+                                <li>前一Activity: org.wikipedia.feed.configure.ConfigureActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot32.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot33.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation16.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step17">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 18</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>39.07s</span>
+                        <span class="text-truncate me-auto">WikipediaLanguagesActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: f510471d</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step17" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.settings.languages.WikipediaLanguagesActivity</li>
+                                <li>操作: click.200.260</li>
+                                <li>时间戳: 2026-04-12T18:36:10.001370</li>
+                                <li>前一Activity: org.wikipedia.settings.SettingsActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot34.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot35.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation17.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step18">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 19</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>27.78s</span>
+                        <span class="text-truncate me-auto">AddLanguagesListActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: b0d9686c</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step18" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.language.addlanguages.AddLanguagesListActivity</li>
+                                <li>操作: click.150.400</li>
+                                <li>时间戳: 2026-04-12T18:36:38.274339</li>
+                                <li>前一Activity: org.wikipedia.settings.languages.WikipediaLanguagesActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot36.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot37.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation18.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step19">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 20</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>39.14s</span>
+                        <span class="text-truncate me-auto">AddLanguagesListActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 0877d213</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step19" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.language.addlanguages.AddLanguagesListActivity</li>
+                                <li>操作: click.1238.114</li>
+                                <li>时间戳: 2026-04-12T18:37:17.947007</li>
+                                <li>前一Activity: org.wikipedia.language.addlanguages.AddLanguagesListActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot38.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot39.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation19.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step20">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 21</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>15.87s</span>
+                        <span class="text-truncate me-auto">AddLanguagesListActivity</span>
+                        <span class="badge bg-secondary action-tag me-1">text</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 04acf795</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step20" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: org.wikipedia.language.addlanguages.AddLanguagesListActivity</li>
+                                <li>操作: text.English</li>
+                                <li>时间戳: 2026-04-12T18:37:34.347415</li>
+                                <li>前一Activity: org.wikipedia.language.addlanguages.AddLanguagesListActivity</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot40.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot41.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation20.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+        
+        <!-- 图片模态框 -->
+        <div class="modal fade" id="imageModal" tabindex="-1">
+            <div class="modal-dialog modal-xl">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">图片预览</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img id="modalImage" class="modal-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+        <script>
+            // 初始化Mermaid
+            mermaid.initialize({ startOnLoad: true, theme: 'default' });
+            
+            // 图片模态框功能
+            function showModal(src) {
+                document.getElementById('modalImage').src = src;
+                new bootstrap.Modal(document.getElementById('imageModal')).show();
+            }
+            
+            // 为所有缩略图绑定点击事件（通过onclick属性已处理，此处保留兼容）
+            document.querySelectorAll('.img-thumbnail').forEach(img => {
+                if (!img.hasAttribute('onclick')) {
+                    img.addEventListener('click', () => showModal(img.src));
+                }
+            });
+        </script>
+    </body>
+    </html>
+    

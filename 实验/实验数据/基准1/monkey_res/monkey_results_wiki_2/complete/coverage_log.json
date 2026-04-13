@@ -1,0 +1,2138 @@
+[
+  {
+    "elapsed_sec": 0,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 5,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 10,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 15,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 20,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 25,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 31,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 36,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 41,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 46,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 51,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 56,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 61,
+    "coverage": 0.014492753623188406,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 68,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 73,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 78,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 83,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 88,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 93,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 99,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 104,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 109,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 114,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 119,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 124,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 131,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 136,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 141,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 146,
+    "coverage": 0.028985507246376812,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 151,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 156,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 161,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 167,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 172,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 177,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 182,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 187,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 193,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 198,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 203,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 209,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 214,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 219,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 224,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 229,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 235,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 240,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 245,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 250,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 255,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 260,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 266,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 271,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 276,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 281,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 286,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 292,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 298,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 303,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 308,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 313,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 318,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 323,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 328,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 334,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 339,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 344,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 349,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 354,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 359,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 364,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 371,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 376,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 381,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 386,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 391,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 396,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 401,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 407,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 412,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 417,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 422,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 427,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 433,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 438,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 444,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 449,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 454,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 459,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 465,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 470,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 475,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 480,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 485,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 490,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 495,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 500,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 507,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 512,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 517,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 522,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 527,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 533,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 538,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 543,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 548,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 553,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 558,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 563,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 569,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 574,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 579,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 584,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 590,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 595,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 601,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 606,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 611,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 616,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 621,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 626,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 632,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 637,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 642,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 647,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 652,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 657,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 663,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 669,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 674,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 679,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 684,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 689,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 694,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 699,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 705,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 710,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 715,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 720,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 725,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 730,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 737,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 742,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 747,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 752,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 757,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 762,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 767,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 773,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 778,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 783,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 788,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 793,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 798,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 804,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 810,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 815,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 820,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 825,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 831,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 836,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 841,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 846,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 851,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 856,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 862,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 867,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 872,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 878,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 883,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 888,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 894,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 899,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 904,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 909,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 914,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 919,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 925,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 930,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 935,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 940,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 946,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 952,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 957,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 962,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 967,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 972,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 977,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 983,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 988,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 993,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 998,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1003,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1008,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1013,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1018,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1023,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1029,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1035,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1040,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1045,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1050,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1055,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1061,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1066,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1071,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1076,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1081,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1086,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1092,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1097,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1102,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1108,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1113,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1119,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1124,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1129,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1134,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1139,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1144,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1150,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1155,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1160,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1165,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1170,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1175,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1181,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1186,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1192,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1197,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1202,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1208,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1213,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1218,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1223,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1228,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1233,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1239,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1244,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1249,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1254,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  },
+  {
+    "elapsed_sec": 1259,
+    "coverage": 0.043478260869565216,
+    "covered": [
+      "org.wikipedia.gallery.GalleryActivity",
+      "org.wikipedia.page.PageActivity",
+      "org.wikipedia.commons.FilePageActivity"
+    ]
+  }
+]

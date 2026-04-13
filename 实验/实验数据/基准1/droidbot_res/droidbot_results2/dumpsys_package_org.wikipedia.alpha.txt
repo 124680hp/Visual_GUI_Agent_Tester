@@ -1,0 +1,317 @@
+Activity Resolver Table:
+  Full MIME Types:
+      text/plain:
+        1be00c1 org.wikipedia.alpha/org.wikipedia.search.SearchActivity filter 8675066
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+        1be00c1 org.wikipedia.alpha/org.wikipedia.search.SearchActivity filter 3607fa7
+          Action: "android.intent.action.PROCESS_TEXT"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+
+  Base MIME Types:
+      text:
+        1be00c1 org.wikipedia.alpha/org.wikipedia.search.SearchActivity filter 8675066
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+        1be00c1 org.wikipedia.alpha/org.wikipedia.search.SearchActivity filter 3607fa7
+          Action: "android.intent.action.PROCESS_TEXT"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+
+  Schemes:
+      http:
+        a1c91cb org.wikipedia.alpha/org.wikipedia.page.PageActivity filter 981da8
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: ".wikipedia.org": -1 WILD
+          Authority: ".wikipedia.org": -1 WILD
+          Authority: ".wikipedia.org": -1 WILD
+          Path: "PatternMatcher{PREFIX: /wiki/}"
+          Path: "PatternMatcher{GLOB: /zh.*}"
+          Path: "PatternMatcher{GLOB: /sr.*}"
+          AutoVerify=true
+      https:
+        a1c91cb org.wikipedia.alpha/org.wikipedia.page.PageActivity filter 981da8
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: ".wikipedia.org": -1 WILD
+          Authority: ".wikipedia.org": -1 WILD
+          Authority: ".wikipedia.org": -1 WILD
+          Path: "PatternMatcher{PREFIX: /wiki/}"
+          Path: "PatternMatcher{GLOB: /zh.*}"
+          Path: "PatternMatcher{GLOB: /sr.*}"
+          AutoVerify=true
+      wikipedia:
+        eb7a989 org.wikipedia.alpha/org.wikipedia.YIR25Icon filter 3df09af
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "wikipedia"
+          Authority: ".wikipedia.org": -1 WILD
+        744a1bc org.wikipedia.alpha/org.wikipedia.DefaultIcon filter 945849a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "wikipedia"
+          Authority: ".wikipedia.org": -1 WILD
+
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        eb7a989 org.wikipedia.alpha/org.wikipedia.YIR25Icon filter 2d11d8e
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.MULTIWINDOW_LAUNCHER"
+        744a1bc org.wikipedia.alpha/org.wikipedia.DefaultIcon filter 4e85545
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.MULTIWINDOW_LAUNCHER"
+
+  MIME Typed Actions:
+      android.intent.action.SEND:
+        1be00c1 org.wikipedia.alpha/org.wikipedia.search.SearchActivity filter 8675066
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+      android.intent.action.PROCESS_TEXT:
+        1be00c1 org.wikipedia.alpha/org.wikipedia.search.SearchActivity filter 3607fa7
+          Action: "android.intent.action.PROCESS_TEXT"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        2e240d8 org.wikipedia.alpha/androidx.profileinstaller.ProfileInstallReceiver filter 212a097
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      .notifications.NotificationPollBroadcastReceiver.ACTION_POLL:
+        496f9c0 org.wikipedia.alpha/org.wikipedia.notifications.NotificationPollBroadcastReceiver filter ee106f9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: ".notifications.NotificationPollBroadcastReceiver.ACTION_POLL"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        2e240d8 org.wikipedia.alpha/androidx.profileinstaller.ProfileInstallReceiver filter 9279c31
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      com.google.android.c2dm.intent.RECEIVE:
+        386063e org.wikipedia.alpha/com.google.firebase.iid.FirebaseInstanceIdReceiver filter 7ebbc9f
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        2e240d8 org.wikipedia.alpha/androidx.profileinstaller.ProfileInstallReceiver filter 65a9f16
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        2e240d8 org.wikipedia.alpha/androidx.profileinstaller.ProfileInstallReceiver filter aa69284
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      android.intent.action.BOOT_COMPLETED:
+        496f9c0 org.wikipedia.alpha/org.wikipedia.notifications.NotificationPollBroadcastReceiver filter ee106f9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: ".notifications.NotificationPollBroadcastReceiver.ACTION_POLL"
+        4d1f1ec org.wikipedia.alpha/androidx.work.impl.background.systemalarm.RescheduleReceiver filter da219b5
+          Action: "android.intent.action.BOOT_COMPLETED"
+      android.appwidget.action.APPWIDGET_UPDATE:
+        9256c54 org.wikipedia.alpha/org.wikipedia.widgets.WidgetProviderSearch filter 8e8e7fd
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+        c880cf2 org.wikipedia.alpha/org.wikipedia.widgets.WidgetProviderFeaturedPage filter f0b6f43
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        8d8484a org.wikipedia.alpha/androidx.work.impl.diagnostics.DiagnosticsReceiver filter d5983bb
+          Action: "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.google.firebase.MESSAGING_EVENT:
+        cd6af33 org.wikipedia.alpha/org.wikipedia.push.WikipediaFirebaseMessagingService filter 53c52f0
+          Action: "com.google.firebase.MESSAGING_EVENT"
+        194a069 org.wikipedia.alpha/com.google.firebase.messaging.FirebaseMessagingService filter f5e7aee
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-500, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      android.accounts.AccountAuthenticator:
+        fa8ca6d org.wikipedia.alpha/org.wikipedia.auth.AuthenticatorService filter 5d996a2
+          Action: "android.accounts.AccountAuthenticator"
+
+Domain verification status:
+  org.wikipedia.alpha:
+    ID: 2933f974-3630-4572-8cb9-810b12555546
+    Signatures: [F5:40:E9:37:41:9A:1F:E3:08:E3:35:31:35:9C:23:CE:19:DF:D8:4A:66:01:E2:EF:85:C2:17:C8:23:A7:08:7F]
+    Domain verification state:
+      *.wikipedia.org: none
+    User all:
+      Verification link handling allowed: true
+      Selection state:
+        Disabled:
+          *.wikipedia.org
+
+Permissions:
+  Permission [org.wikipedia.alpha.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (719c250):
+    sourcePackage=org.wikipedia.alpha
+    uid=10053 gids=[] type=0 prot=signature
+    perm=PermissionInfo{90c4c49 org.wikipedia.alpha.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+
+Registered ContentProviders:
+  org.wikipedia.alpha/com.google.mlkit.common.internal.MlKitInitProvider:
+    Provider{2f0e94e org.wikipedia.alpha/com.google.mlkit.common.internal.MlKitInitProvider}
+  org.wikipedia.alpha/leakcanary.internal.PlumberInstaller:
+    Provider{7fd4a6f org.wikipedia.alpha/leakcanary.internal.PlumberInstaller}
+  org.wikipedia.alpha/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{460b37c org.wikipedia.alpha/com.google.firebase.provider.FirebaseInitProvider}
+  org.wikipedia.alpha/androidx.startup.InitializationProvider:
+    Provider{1c46405 org.wikipedia.alpha/androidx.startup.InitializationProvider}
+  org.wikipedia.alpha/org.wikipedia.WikipediaFileProvider:
+    Provider{7f64c5a org.wikipedia.alpha/org.wikipedia.WikipediaFileProvider}
+
+ContentProvider Authorities:
+  [org.wikipedia.alpha.plumber-installer]:
+    Provider{7fd4a6f org.wikipedia.alpha/leakcanary.internal.PlumberInstaller}
+      applicationInfo=ApplicationInfo{6be1e8b org.wikipedia.alpha}
+  [org.wikipedia.alpha.fileprovider]:
+    Provider{7f64c5a org.wikipedia.alpha/org.wikipedia.WikipediaFileProvider}
+      applicationInfo=ApplicationInfo{6c38b68 org.wikipedia.alpha}
+  [org.wikipedia.alpha.androidx-startup]:
+    Provider{1c46405 org.wikipedia.alpha/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{2c3b81 org.wikipedia.alpha}
+  [org.wikipedia.alpha.firebaseinitprovider]:
+    Provider{460b37c org.wikipedia.alpha/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{3bcd426 org.wikipedia.alpha}
+  [org.wikipedia.alpha.mlkitinitprovider]:
+    Provider{2f0e94e org.wikipedia.alpha/com.google.mlkit.common.internal.MlKitInitProvider}
+      applicationInfo=ApplicationInfo{b6e1867 org.wikipedia.alpha}
+
+Key Set Manager:
+  [org.wikipedia.alpha]
+      Signing KeySets: 62
+
+Packages:
+  Package [org.wikipedia.alpha] (ff9f614):
+    userId=10053
+    pkg=Package{de00ebd org.wikipedia.alpha}
+    codePath=/data/app/~~sx1lVIg3Hs_VPRiTm24gvw==/org.wikipedia.alpha-zs_L2gj9qd-ril6wHIzJyA==
+    resourcePath=/data/app/~~sx1lVIg3Hs_VPRiTm24gvw==/org.wikipedia.alpha-zs_L2gj9qd-ril6wHIzJyA==
+    legacyNativeLibraryDir=/data/app/~~sx1lVIg3Hs_VPRiTm24gvw==/org.wikipedia.alpha-zs_L2gj9qd-ril6wHIzJyA==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=50578 minSdk=23 targetSdk=36
+    minExtensionVersions=[]
+    versionName=50578-alpha-2026-04-09
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=PackageImpl{de00ebd org.wikipedia.alpha}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesIntents=[Intent { act=android.intent.action.VIEW dat=https:///... }, Intent { act=android.speech.action.RECOGNIZE_SPEECH }]
+    dataDir=/data/user/0/org.wikipedia.alpha
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      com.sec.android.app.multiwindow
+      org.apache.http.legacy
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2026-04-11 20:40:57
+    firstInstallTime=2026-04-11 20:40:57
+    lastUpdateTime=2026-04-11 20:40:57
+    installerPackageName=host-file-mumu-app-store
+    signatures=PackageSignatures{120cb2 version:3, signatures:[7c35f577], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    declared permissions:
+      org.wikipedia.alpha.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.INTERNET
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.VIBRATE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.POST_NOTIFICATIONS
+      android.permission.WAKE_LOCK
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+      android.permission.READ_PHONE_STATE
+      android.permission.READ_EXTERNAL_STORAGE
+      com.google.android.c2dm.permission.RECEIVE
+      android.permission.FOREGROUND_SERVICE
+      android.permission.ACCESS_WIFI_STATE
+      org.wikipedia.alpha.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      org.wikipedia.alpha.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=1313088 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-T2q0.frro
+        /data/resource-cache/com.android.systemui-accent-XnjD.frro
+      gids=[3003]
+      runtime permissions:
+        android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_PHONE_STATE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+      disabledComponents:
+        androidx.work.impl.background.systemalarm.RescheduleReceiver
+      enabledComponents:
+        androidx.work.impl.background.systemjob.SystemJobService
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+  queries via intent:
+  queryable via interaction:
+    User 0:
+      [android,com.mumu.shared.sdk,com.netease.mumu.cloner,com.sohu.inputmethod.sogou.chuizi,com.netease.nemu_vapi_android.nemu,com.mumu.store,com.android.keychain,com.android.providers.settings,com.android.settings,com.android.location.fused]:
+        org.wikipedia.alpha
+      org.wikipedia.alpha:
+        com.android.providers.downloads
+      io.github.ylimit.droidbotapp:
+        org.wikipedia.alpha
+  queryable via uses-library:
+
+Package Changes:
+  Sequence number=2
+  User 0:
+    seq=1, package=org.wikipedia.alpha
+
+
+Dexopt state:
+  [org.wikipedia.alpha]
+    path: /data/app/~~sx1lVIg3Hs_VPRiTm24gvw==/org.wikipedia.alpha-zs_L2gj9qd-ril6wHIzJyA==/base.apk
+      x86_64: [status=verify] [reason=install]
+
+
+Compiler stats:
+  [org.wikipedia.alpha]
+    (No recorded stats)
+Snapshot statistics
+   Unrecorded-hits: 128  Cork-level: 0
+   Summary stats               TotBlds     TotUsed     TotCork     BigBlds    ShortLvd     TotTime     MaxTime
+          0:44         now           2        1311           0           0           0           0           0
+          1:47        0:44          61       15281           0           1          13          37          10
+          1:47         now          63       16592           0           1          13          37          10
+
+   Build times                  <= 1ms      <= 2ms      <= 5ms     <= 10ms     <= 20ms     <= 50ms    <= 100ms     > 100ms
+          0:44         now           2           0           0           0           0           0           0           0
+          1:47        0:44          58           0           2           1           0           0           0           0
+          1:47         now          60           0           2           1           0           0           0           0
+
+   Use counters                   <= 1        <= 2        <= 5       <= 10       <= 20       <= 50      <= 100       > 100
+          0:44         now           0           0           0           0           1           0           0           1
+          1:47        0:44          10           1           1           1           4           4           8          31
+          1:47         now          10           1           1           1           5           4           8          32

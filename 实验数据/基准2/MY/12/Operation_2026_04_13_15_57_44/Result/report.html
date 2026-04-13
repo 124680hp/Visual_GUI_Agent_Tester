@@ -1,0 +1,1407 @@
+
+    <!DOCTYPE html>
+    <html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AI自动化测试报告</title>
+        <link href="https://cdn.bootcdn.net/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+        <style>
+            .card-header { cursor: pointer; }
+            .step-card { margin-bottom: 15px; }
+            .img-thumbnail { max-width: 300px; cursor: pointer; }
+            .modal-img { width: 100%; }
+            .timeline-stack { display: flex; height: 30px; background-color: #e9ecef; border-radius: 4px; overflow: hidden; }
+            .timeline-stack > div { height: 100%; transition: all 0.2s; }
+            .timeline-stack > div:hover { opacity: 0.8; }
+            .crash-badge { position: absolute; top: 5px; right: 5px; }
+            .activity-badge { margin-right: 5px; }
+            .action-tag { margin-right: 3px; }
+            .mermaid-container { background: #f8f9fa; padding: 20px; border-radius: 8px; overflow-x: auto; }
+        </style>
+    </head>
+    <body>
+        <div class="container py-4">
+            <h1 class="text-center mb-4">AI自动化测试报告</h1>
+            
+            <!-- 概览卡片 -->
+            <div class="row mb-4">
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>14</h1>
+                            <p class="text-muted">总步骤数</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-danger text-white">
+                        <div class="card-body">
+                            <h1>0</h1>
+                            <p>崩溃次数</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>1</h1>
+                            <p class="text-muted">覆盖活动</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center bg-light">
+                        <div class="card-body">
+                            <h1>465.90s</h1>
+                            <p class="text-muted">总测试时间</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mermaid 流程图 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">测试流程 (状态转换图)</h5>
+                </div>
+                <div class="card-body mermaid-container">
+                    <pre class="mermaid" style="text-align: center;">
+flowchart TD
+    711d6a89 -- ['click.607.1094'] --> b4bbe1b5
+    b4bbe1b5 -- ['click.100.225'] --> 80721646
+    80721646 -- ['click.100.346'] --> d51b1d08
+    d51b1d08 -- ['click.120.960'] --> f7f85765
+    f7f85765 -- ['click.120.960'] --> e377a70e
+    e377a70e -- ['click.120.1090'] --> 33cdc6d4
+    33cdc6d4 -- ['click.120.1090'] --> 0716badc
+    0716badc -- ['click.620.1218'] --> d9ef5a31
+    d9ef5a31 -- ['click.360.350'] --> ebe705fb
+    ebe705fb -- ['click.528.1208'] --> 94ae63d5
+    94ae63d5 -- ['click.491.725'] --> 36c61418
+                    </pre>
+                </div>
+            </div>
+            <!-- 页面节点可视化 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">页面节点详情（状态转换图对应）</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 711d6a89
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot0.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 1
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: b4bbe1b5
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot2.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 2,3
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 80721646
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot6.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 4
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: d51b1d08
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot8.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 5
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: f7f85765
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot10.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 6
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: e377a70e
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot12.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 7
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 33cdc6d4
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot14.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 8
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 0716badc
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot16.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 9
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: d9ef5a31
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot18.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 10,11
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: ebe705fb
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot22.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 12
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 94ae63d5
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot24.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 13
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-dark text-white small">
+                        页面ID: 36c61418
+                    </div>
+                    <div class="card-body">
+                        <p class="small text-muted mb-1">
+                            com.evening.dailylife.app.main.MainActivityAliasDefault
+                        </p>
+                        <img src="../ScreenShot/ScreenShot26.png" 
+                             class="img-fluid rounded mb-2"
+                             style="cursor:pointer"
+                             onclick="showModal(this.src)">
+                        <div>
+                            <span class="badge bg-secondary">
+                                出现步骤: 14
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+                    </div>
+                </div>
+            </div>
+            <!-- 时间分布可视化（水平堆叠条） -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">步骤时间分布 (悬停在色块上查看详情)</h5>
+                </div>
+                <div class="card-body">
+                    <div class="timeline-stack mb-2">
+                        <div style="width:6.39%; background-color:hsl(0, 70%, 60%);" title="步骤1: 29.75s (6.4%)"></div><div style="width:6.79%; background-color:hsl(37, 70%, 60%);" title="步骤2: 31.63s (6.8%)"></div><div style="width:7.44%; background-color:hsl(74, 70%, 60%);" title="步骤3: 34.66s (7.4%)"></div><div style="width:5.92%; background-color:hsl(111, 70%, 60%);" title="步骤4: 27.56s (5.9%)"></div><div style="width:14.32%; background-color:hsl(148, 70%, 60%);" title="步骤5: 66.73s (14.3%)"></div><div style="width:8.80%; background-color:hsl(185, 70%, 60%);" title="步骤6: 41.02s (8.8%)"></div><div style="width:5.42%; background-color:hsl(222, 70%, 60%);" title="步骤7: 25.24s (5.4%)"></div><div style="width:5.94%; background-color:hsl(259, 70%, 60%);" title="步骤8: 27.67s (5.9%)"></div><div style="width:7.18%; background-color:hsl(296, 70%, 60%);" title="步骤9: 33.47s (7.2%)"></div><div style="width:8.83%; background-color:hsl(333, 70%, 60%);" title="步骤10: 41.15s (8.8%)"></div><div style="width:6.28%; background-color:hsl(10, 70%, 60%);" title="步骤11: 29.27s (6.3%)"></div><div style="width:6.19%; background-color:hsl(47, 70%, 60%);" title="步骤12: 28.83s (6.2%)"></div><div style="width:6.21%; background-color:hsl(84, 70%, 60%);" title="步骤13: 28.92s (6.2%)"></div><div style="width:2.34%; background-color:hsl(121, 70%, 60%);" title="步骤14: 10.92s (2.3%)"></div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <small>0s</small>
+                        <small>465.90s</small>
+                    </div>
+                    <p class="mt-2">平均步骤时间: <strong>32.63s</strong></p>
+                </div>
+            </div>
+            
+            <!-- 活动覆盖 -->
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">覆盖的Activity (1)</h5>
+                </div>
+                <div class="card-body">
+                    <span class="badge bg-primary activity-badge">com.evening.dailylife.app.main.MainActivityAliasDefault</span>
+                </div>
+            </div>
+            
+            <!-- 测试步骤详情 -->
+            <h3 class="mb-3">测试步骤详情</h3>
+            <div class="accordion" id="stepsAccordion">
+                
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step0">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 1</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>29.75s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 711d6a89</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step0" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.607.1094</li>
+                                <li>时间戳: 2026-04-13T15:59:09.808379</li>
+                                <li>前一Activity: 无</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot0.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot1.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation0.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step1">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 2</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>31.63s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: b4bbe1b5</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step1" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.136.225</li>
+                                <li>时间戳: 2026-04-13T15:59:42.013514</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot2.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot3.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation1.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step2">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 3</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>34.66s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: b4bbe1b5</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step2" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.100.225</li>
+                                <li>时间戳: 2026-04-13T16:00:17.267884</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot4.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot5.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation2.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step3">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 4</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>27.56s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 80721646</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step3" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.100.346</li>
+                                <li>时间戳: 2026-04-13T16:00:45.407267</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot6.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot7.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation3.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step4">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 5</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>66.73s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d51b1d08</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step4" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.120.960</li>
+                                <li>时间戳: 2026-04-13T16:01:52.696294</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot8.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot9.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation4.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step5">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 6</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>41.02s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: f7f85765</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step5" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.120.960</li>
+                                <li>时间戳: 2026-04-13T16:02:34.298081</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot10.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot11.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation5.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step6">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 7</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>25.24s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: e377a70e</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step6" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.120.1090</li>
+                                <li>时间戳: 2026-04-13T16:03:00.077401</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot12.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot13.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation6.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step7">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 8</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>27.67s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 33cdc6d4</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step7" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.120.1090</li>
+                                <li>时间戳: 2026-04-13T16:03:28.253038</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot14.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot15.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation7.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step8">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 9</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>33.47s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 0716badc</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step8" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.620.1218</li>
+                                <li>时间戳: 2026-04-13T16:04:02.263536</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot16.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot17.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation8.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step9">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 10</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>41.15s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d9ef5a31</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step9" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.180.270</li>
+                                <li>时间戳: 2026-04-13T16:04:43.905725</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot18.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot19.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation9.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step10">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 11</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>29.27s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: d9ef5a31</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step10" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.360.350</li>
+                                <li>时间戳: 2026-04-13T16:05:13.689870</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot20.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot21.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation10.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step11">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 12</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>28.83s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: ebe705fb</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step11" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.528.1208</li>
+                                <li>时间戳: 2026-04-13T16:05:43.042694</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot22.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot23.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation11.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step12">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 13</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>28.92s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">click</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 94ae63d5</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step12" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: click.491.725</li>
+                                <li>时间戳: 2026-04-13T16:06:12.532296</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot24.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot25.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="../OperationImage/Operation12.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item step-card">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#step13">
+                    <div class="d-flex w-100 align-items-center">
+                        <span class="badge bg-primary me-2">步骤 14</span>
+                        <span class="me-3"><i class="fas fa-clock me-1"></i>10.92s</span>
+                        <span class="text-truncate me-auto">MainActivityAliasDefault</span>
+                        <span class="badge bg-secondary action-tag me-1">end</span>
+                        
+                        
+                        <span class="ms-2 text-muted small">指纹: 36c61418</span>
+                    </div>
+                </button>
+            </h2>
+            <div id="step13" class="accordion-collapse collapse" data-bs-parent="#stepsAccordion">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>基本信息</h6>
+                            <ul class="small">
+                                <li>Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                                <li>操作: end</li>
+                                <li>时间戳: 2026-04-13T16:06:23.981743</li>
+                                <li>前一Activity: com.evening.dailylife.app.main.MainActivityAliasDefault</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>页面截图</h6>
+                            <div class="row g-2">
+                                
+                <div class="col-auto">
+                    <img src="../ScreenShot/ScreenShot26.png" class="img-thumbnail" style="max-width:120px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-2">
+                    <h6>处理过程可视化</h6>
+                    <div class="row g-2">
+                        
+                <div class="col-auto text-center">
+                    <small>ICON</small>
+                    <img src="../ICON_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>OCR</small>
+                    <img src="../OCR_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>融合</small>
+                    <img src="../MIX_ProcessImage/annotated_image13.png" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                <div class="col-auto text-center">
+                    <small>操作</small>
+                    <img src="None" class="img-thumbnail" style="max-width:100px; cursor:pointer;" onclick="showModal(this.src)">
+                </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+        
+        <!-- 图片模态框 -->
+        <div class="modal fade" id="imageModal" tabindex="-1">
+            <div class="modal-dialog modal-xl">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">图片预览</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img id="modalImage" class="modal-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+        <script>
+            // 初始化Mermaid
+            mermaid.initialize({ startOnLoad: true, theme: 'default' });
+            
+            // 图片模态框功能
+            function showModal(src) {
+                document.getElementById('modalImage').src = src;
+                new bootstrap.Modal(document.getElementById('imageModal')).show();
+            }
+            
+            // 为所有缩略图绑定点击事件（通过onclick属性已处理，此处保留兼容）
+            document.querySelectorAll('.img-thumbnail').forEach(img => {
+                if (!img.hasAttribute('onclick')) {
+                    img.addEventListener('click', () => showModal(img.src));
+                }
+            });
+        </script>
+    </body>
+    </html>
+    

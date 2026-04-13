@@ -1,0 +1,133 @@
+add device 1: /dev/input/event5
+  name:     "Xiaomi Joystick"
+add device 2: /dev/input/event4
+  name:     "Xiaomi Input"
+add device 3: /dev/input/event3
+  name:     "Xiaomi mouse integration"
+add device 4: /dev/input/event1
+  name:     "Sleep Button"
+add device 5: /dev/input/event2
+  name:     "Video Bus"
+add device 6: /dev/input/event0
+  name:     "Power Button"
+[     109.151770] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.151770] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.151850] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.151850] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.151857] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.151857] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.152058] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.152058] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193431] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193431] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193474] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193474] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193478] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193478] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193490] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193490] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193494] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193494] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193497] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193497] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193499] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193499] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     109.193511] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     109.193511] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616071] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616071] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616107] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616107] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616111] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616111] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616115] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616115] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616117] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616117] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616120] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616120] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616123] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616123] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616125] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616125] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616128] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616128] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616131] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616131] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616134] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616134] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616136] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616136] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616139] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616139] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616142] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616142] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616144] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616144] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616147] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616147] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616150] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616150] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616158] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616158] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616160] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616160] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616163] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616163] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616166] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.616166] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.616170] /dev/input/event4: EV_REL       REL_X                000002ee            
+[     115.616170] /dev/input/event4: EV_REL       REL_Y                0000028b            
+[     115.616170] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.784228] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.784228] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.784372] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.784372] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.784380] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.784380] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.784392] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.784392] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.834206] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.834206] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.834218] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.834218] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.834220] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.834220] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.834234] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.834234] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.838301] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.838301] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.838343] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.838343] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.838346] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.838346] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     115.838360] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     115.838360] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.841944] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.841944] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842088] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842088] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842134] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842134] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842165] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842165] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842174] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842174] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842181] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842181] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842230] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842230] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842239] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842239] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842246] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842246] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842252] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842252] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842259] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842259] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842265] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842265] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842272] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842272] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            
+[     117.842278] /dev/input/event4: EV_KEY       BTN_TOUCH            UP                  
+[     117.842278] /dev/input/event4: EV_SYN       SYN_REPORT           ffffffff            

@@ -1,0 +1,77 @@
+{
+  "total_steps": 3,
+  "crashes": 0,
+  "activity_coverage": {
+    "total": 1,
+    "details": [
+      "com.escodro.alkaa.MainActivity"
+    ]
+  },
+  "time_metrics": {
+    "total_time": 70.74,
+    "average_step_time": 22.51,
+    "step_timings": [
+      31.24,
+      24.97,
+      11.31
+    ]
+  },
+  "test_steps": [
+    {
+      "step": 0,
+      "action": [
+        "click.391.284"
+      ],
+      "previous_activity": "",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "32548405",
+      "screenshot": "../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image0.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image0.png",
+      "operation_img": "../OperationImage/Operation0.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image0.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 31.24,
+      "timestamp": "2026-04-13T13:13:17.832986"
+    },
+    {
+      "step": 1,
+      "action": [
+        "click.855.375"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "a2ef1aae",
+      "screenshot": "../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image1.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image1.png",
+      "operation_img": "../OperationImage/Operation1.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image1.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 24.97,
+      "timestamp": "2026-04-13T13:13:43.356944"
+    },
+    {
+      "step": 2,
+      "action": [
+        "end"
+      ],
+      "previous_activity": "com.escodro.alkaa.MainActivity",
+      "activity": "com.escodro.alkaa.MainActivity",
+      "page_fingerprint": "eafdf922",
+      "screenshot": "../ScreenShot/ScreenShot4.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image2.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image2.png",
+      "operation_img": "None",
+      "refine_process": "../MIX_ProcessImage/annotated_image2.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 11.31,
+      "timestamp": "2026-04-13T13:13:55.211709"
+    }
+  ],
+  "mermaid_flow": "flowchart TD\n    32548405 -- ['click.391.284'] --> a2ef1aae\n    a2ef1aae -- ['click.855.375'] --> eafdf922",
+  "mermaid_nodes": "flowchart TD\n    32548405[com.escodro.alkaa.MainActivity(1:12 | Tasks | More | Select a)(../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png)(1)]\n    a2ef1aae[com.escodro.alkaa.MainActivity(1:13 | Tasks | Test | Test | M)(../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png)(1)]\n    eafdf922[com.escodro.alkaa.MainActivity(1:13 | Tasks | Test | Test | M)(../ScreenShot/ScreenShot4.png)(1)]"
+}

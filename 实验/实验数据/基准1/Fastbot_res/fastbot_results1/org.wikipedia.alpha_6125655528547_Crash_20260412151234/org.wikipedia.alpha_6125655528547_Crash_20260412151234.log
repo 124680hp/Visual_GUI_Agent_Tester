@@ -1,0 +1,13 @@
+
+20260412151234
+crash:
+// CRASH: org.wikipedia.alpha (pid 8475) (dump time: 2026-04-12 15:12:34
+// Version: 
+// Long Msg: java.lang.Error: No Vulkan compatible GPU found
+// 	at org.maplibre.android.maps.renderer.MapRenderer.nativeOnSurfaceCreated(Native Method)
+// 	at org.maplibre.android.maps.renderer.MapRenderer.onSurfaceCreated(r8-map-id-ffd2e356618421c0f27c37e639b9062a5acb75a20de797306dc19349dc874e18:1)
+// 	at org.maplibre.android.maps.renderer.MapRendererFactory$2.onSurfaceCreated(r8-map-id-ffd2e356618421c0f27c37e639b9062a5acb75a20de797306dc19349dc874e18:6)
+// 	at org.maplibre.android.maps.renderer.surfaceview.MapLibreVulkanSurfaceView$VulkanThread.guardedRun(r8-map-id-ffd2e356618421c0f27c37e639b9062a5acb75a20de797306dc19349dc874e18:219)
+// 	at org.maplibre.android.maps.renderer.surfaceview.MapLibreVulkanSurfaceView$VulkanThread.run(r8-map-id-ffd2e356618421c0f27c37e639b9062a5acb75a20de797306dc19349dc874e18:24)
+// crash end
+

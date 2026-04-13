@@ -1,0 +1,57 @@
+{
+  "tag": "2026-04-12_135132",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u663e\u793a\u6807\u7b7e\u9875",
+      "children": [
+        10
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          1208,
+          48
+        ],
+        [
+          1280,
+          120
+        ]
+      ],
+      "resource_id": "org.wikipedia.alpha:id/menu_tabs",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 8,
+      "temp_id": 9,
+      "size": "72*72",
+      "signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/menu_tabs[text]None[enabled,,]",
+      "view_str": "c03fe030c88df38e22802c5040f50c6f",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]org.wikipedia.alpha:id/menu_tabs",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "0",
+      "desc": "<button text='\u663e\u793a\u6807\u7b7e\u9875' bound_box=1208,48,1280,120></button>"
+    }
+  },
+  "start_state": "10ffeab7528879b8ec485f44e9f0fb11",
+  "stop_state": "dcf73f0379decda7a622b8ae7bc4081c",
+  "event_str": "TouchEvent(state=10ffeab7528879b8ec485f44e9f0fb11, view=c03fe030c88df38e22802c5040f50c6f(DefaultIcon/FrameLayout-))"
+}

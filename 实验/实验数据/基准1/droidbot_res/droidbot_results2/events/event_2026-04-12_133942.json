@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_133942",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          252,
+          268
+        ],
+        [
+          688,
+          322
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u7684\u5f1f\u5f1f\u827e\u514b\u3002\u8282\u76ee\u64ad\u51fa\u540e\u7684\u521d\u6b65\u53cd\u54cd\u4ee5\u8d1f\u9762\u4e3a\u4e3b\uff0c\u591a\u4f4d\u8bc4\u8bba\u5458\u5bf9\u5267\u60c5\u4e2d\u65e0\u7aef\u51fa\u73b0\u7684\u7325\u4eb5\u5185\u5bb9\u611f\u5230\u7279\u522b\u4e0d\u6ee1\u3002\u591a\u4f4d\u8bc4\u8bba\u5458\u8fd8\u5c06\u5267\u96c6\u4e0e\u4ed6\u4eec\u773c\u4e2d\u66f4\u4e3a\u590d\u6742\u548c\u5fae\u5999\u7684\u52a8\u753b\u8282\u76ee\u76f8\u6bd4\uff0c\u89c9\u5f97\u300a",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 31,
+      "temp_id": 62,
+      "size": "436*54",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]None[enabled,,]",
+      "view_str": "2917530217b1058cce096f2c41ded30d",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "34",
+      "desc": "<button bound_box=252,268,688,322>\u7684\u5f1f\u5f1f\u827e\u514b\u3002\u8282\u76ee\u64ad\u51fa\u540e\u7684\u521d\u6b65\u53cd\u54cd\u4ee5\u8d1f\u9762\u4e3a\u4e3b\uff0c\u591a\u4f4d\u8bc4\u8bba\u5458\u5bf9\u5267\u60c5\u4e2d\u65e0\u7aef\u51fa\u73b0\u7684\u7325\u4eb5\u5185\u5bb9\u611f\u5230\u7279\u522b\u4e0d\u6ee1\u3002\u591a\u4f4d\u8bc4\u8bba\u5458\u8fd8\u5c06\u5267\u96c6\u4e0e\u4ed6\u4eec\u773c\u4e2d\u66f4\u4e3a\u590d\u6742\u548c\u5fae\u5999\u7684\u52a8\u753b\u8282\u76ee\u76f8\u6bd4\uff0c\u89c9\u5f97\u300a</button>"
+    }
+  },
+  "start_state": "4467121025713797bb973290d30217a2",
+  "stop_state": "4467121025713797bb973290d30217a2",
+  "event_str": "TouchEvent(state=4467121025713797bb973290d30217a2, view=2917530217b1058cce096f2c41ded30d(PageActivity/TextView-\u7684\u5f1f\u5f1f\u827e\u514b\u3002\u8282\u76ee\u64ad\u51fa))"
+}

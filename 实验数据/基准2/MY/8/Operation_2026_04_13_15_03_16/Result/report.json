@@ -1,0 +1,77 @@
+{
+  "total_steps": 3,
+  "crashes": 0,
+  "activity_coverage": {
+    "total": 1,
+    "details": [
+      "com.evening.dailylife.app.main.MainActivityAliasDefault"
+    ]
+  },
+  "time_metrics": {
+    "total_time": 70.45,
+    "average_step_time": 22.46,
+    "step_timings": [
+      28.81,
+      26.44,
+      12.12
+    ]
+  },
+  "test_steps": [
+    {
+      "step": 0,
+      "action": [
+        "click.633.1243"
+      ],
+      "previous_activity": "",
+      "activity": "com.evening.dailylife.app.main.MainActivityAliasDefault",
+      "page_fingerprint": "4bb5a8f8",
+      "screenshot": "../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image0.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image0.png",
+      "operation_img": "../OperationImage/Operation0.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image0.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 28.81,
+      "timestamp": "2026-04-13T15:03:58.911689"
+    },
+    {
+      "step": 1,
+      "action": [
+        "click.144.441"
+      ],
+      "previous_activity": "com.evening.dailylife.app.main.MainActivityAliasDefault",
+      "activity": "com.evening.dailylife.app.main.MainActivityAliasDefault",
+      "page_fingerprint": "be5ad2c9",
+      "screenshot": "../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image1.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image1.png",
+      "operation_img": "../OperationImage/Operation1.png",
+      "refine_process": "../MIX_ProcessImage/annotated_image1.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 26.44,
+      "timestamp": "2026-04-13T15:04:25.875444"
+    },
+    {
+      "step": 2,
+      "action": [
+        "end"
+      ],
+      "previous_activity": "com.evening.dailylife.app.main.MainActivityAliasDefault",
+      "activity": "com.evening.dailylife.app.main.MainActivityAliasDefault",
+      "page_fingerprint": "f4dede0f",
+      "screenshot": "../ScreenShot/ScreenShot4.png",
+      "icon_process": "../ICON_ProcessImage/annotated_image2.png",
+      "ocr_process": "../OCR_ProcessImage/annotated_image2.png",
+      "operation_img": "None",
+      "refine_process": "../MIX_ProcessImage/annotated_image2.png",
+      "crash": false,
+      "bug_dectect": false,
+      "step_time": 12.12,
+      "timestamp": "2026-04-13T15:04:38.557996"
+    }
+  ],
+  "mermaid_flow": "flowchart TD\n    4bb5a8f8 -- ['click.633.1243'] --> be5ad2c9\n    be5ad2c9 -- ['click.144.441'] --> f4dede0f",
+  "mermaid_nodes": "flowchart TD\n    4bb5a8f8[com.evening.dailylife.app.main.MainActivityAliasDefault(3:03 | 9\u5b53\u8bb0\u8d26 | 2026\u5e74 | \u6536\u5165 | \u652f\u51fa )(../ScreenShot/ScreenShot0.png,../ScreenShot/ScreenShot1.png)(1)]\n    be5ad2c9[com.evening.dailylife.app.main.MainActivityAliasDefault(3:03 | \u5df2\u8fde\u7eed\u6253\u5361 | \u8bb0\u8d26\u603b\u5929\u6570 | \u8bb0\u8d26\u603b\u7b14\u6570 |)(../ScreenShot/ScreenShot2.png,../ScreenShot/ScreenShot3.png)(1)]\n    f4dede0f[com.evening.dailylife.app.main.MainActivityAliasDefault(3:04 | \u901a\u7528\u8bbe\u7f6e | \u4e3b\u9898 | \u52a8\u6001\u989c\u8272 | \u5e94\u7528\u6765\u81ea)(../ScreenShot/ScreenShot4.png)(1)]"
+}

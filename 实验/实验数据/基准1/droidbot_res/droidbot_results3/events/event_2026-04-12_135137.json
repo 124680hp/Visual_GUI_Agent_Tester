@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_135137",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u65b0\u6807\u7b7e\u9875",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          48
+        ],
+        [
+          84,
+          120
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.ImageButton",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 7,
+      "size": "84*72",
+      "signature": "[class]android.widget.ImageButton[resource_id]None[text]None[enabled,,]",
+      "view_str": "e0dc7102618f2bcef06055b1d902ad88",
+      "content_free_signature": "[class]android.widget.ImageButton[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "0",
+      "desc": "<button text='\u65b0\u6807\u7b7e\u9875' bound_box=0,48,84,120></button>"
+    }
+  },
+  "start_state": "dcf73f0379decda7a622b8ae7bc4081c",
+  "stop_state": "e2fe0950ea866bc7a29ea4b35e3c61b8",
+  "event_str": "TouchEvent(state=dcf73f0379decda7a622b8ae7bc4081c, view=e0dc7102618f2bcef06055b1d902ad88(TabActivity/ImageButton-))"
+}

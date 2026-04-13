@@ -1,0 +1,55 @@
+{
+  "tag": "2026-04-12_134149",
+  "event": {
+    "event_type": "touch",
+    "log_lines": null,
+    "x": null,
+    "y": null,
+    "view": {
+      "package": "org.wikipedia.alpha",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          82,
+          627
+        ],
+        [
+          519,
+          660
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u8d1f\u8d23\u5728\u654c\u65b9\u6218\u7565\u7eb5\u6df1\u5730\u533a\u89c4\u5212\u3001\u534f\u8c03\u5e76\u5b9e\u65bd\u957f\u7a0b\u3001\u7279\u79cd\u53ca\u591a\u519b\u79cd\u884c\u52a8\uff1f",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 122,
+      "temp_id": 128,
+      "size": "437*33",
+      "signature": "[class]android.widget.TextView[resource_id]None[text]\u8d1f\u8d23\u5728\u654c\u65b9\u6218\u7565\u7eb5\u6df1\u5730\u533a\u89c4\u5212\u3001\u534f\u8c03\u5e76\u5b9e\u65bd\u957f\u7a0b\u3001\u7279\u79cd\u53ca\u591a\u519b\u79cd\u884c\u52a8\uff1f[enabled,,]",
+      "view_str": "4aff8392c2ebe4660886c4d8fc26d5df",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]None",
+      "allowed_actions": [
+        "touch"
+      ],
+      "special_attrs": [],
+      "local_id": "87",
+      "desc": "<button bound_box=82,627,519,660>\u8d1f\u8d23\u5728\u654c\u65b9\u6218\u7565\u7eb5\u6df1\u5730\u533a\u89c4\u5212\u3001\u534f\u8c03\u5e76\u5b9e\u65bd\u957f\u7a0b\u3001\u7279\u79cd\u53ca\u591a\u519b\u79cd\u884c\u52a8\uff1f</button>"
+    }
+  },
+  "start_state": "4467121025713797bb973290d30217a2",
+  "stop_state": "4467121025713797bb973290d30217a2",
+  "event_str": "TouchEvent(state=4467121025713797bb973290d30217a2, view=4aff8392c2ebe4660886c4d8fc26d5df(PageActivity/TextView-\u8d1f\u8d23\u5728\u654c\u65b9\u6218\u7565\u7eb5\u6df1\u5730))"
+}
